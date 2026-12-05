@@ -5,3 +5,7 @@ ok synbreedData_1.5.tar.gz 7db27d48cd21
 ok RiceDiversity.44K.MSU6.Genotypes_PLINK.zip c264aa344d92
 ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 175 configurations
+[SOY__yield__RKHS__rand] rep 0 done 201s r=0.729
+[SOY__yield__RKHS__group] rep 0 done 205s r=0.556
+[SOY__yield__GBLUP__group] rep 0 done 230s r=0.605
+[SOY__yield__GBLUP__rand] rep 0 done 233s r=0.741
