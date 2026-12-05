@@ -9,3 +9,9 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [SOY__yield__RKHS__group] rep 0 done 205s r=0.556
 [SOY__yield__GBLUP__group] rep 0 done 230s r=0.605
 [SOY__yield__GBLUP__rand] rep 0 done 233s r=0.741
+[SOY__yield__RKHS__rand] rep 1 done 384s r=0.722
+[SOY__yield__RKHS__group] rep 1 done 387s r=0.574
+[SOY__yield__GBLUP__group] rep 1 done 444s r=0.612
+[SOY__yield__GBLUP__rand] rep 1 done 450s r=0.738
+[SOY__yield__RKHS__group] rep 2 done 596s r=0.548
+[SOY__yield__RKHS__rand] rep 2 done 601s r=0.728

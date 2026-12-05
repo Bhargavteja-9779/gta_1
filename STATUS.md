@@ -24,6 +24,7 @@ Branch: `claude/compassionate-maxwell-n7svv0`. All work lives under `Target_Jour
 - User constraint: verified final acceptance <= 72 days; Q1 JCR; high IF; Oxford/Frontiers fine; NOT MDPI.
 
 ## NEXT STEP
-- Full experiment grid: `cd Target_Journal_Submission/code && python3 run_all.py --mode full --jobs 4 > ../results/experiment_logs/run_full.log 2>&1` (RESUMABLE: skips configs whose results/metrics/<cfg>.csv exists). Started 2026-12-05 ~19:15 UTC. If the session restarted, relaunch the same command.
-- In parallel, write: src/statistics/analysis.py, src/visualization/figures.py, src/evaluation/tables.py, experiments/decision_analysis.py (E9), experiments/timing.py (E6), references (Crossref-verified).
-- Early observation (one fold, SOY yield, group shift): GAUSS/CV+ NOT under-covering (0.91-0.92), group methods over-cover (~0.965). H2 may be false for NAM. Report honestly whatever the full grid shows.
+1. Full grid is running DETACHED (`nohup setsid python3 run_all.py --mode full --jobs 4`), log: Target_Journal_Submission/results/experiment_logs/run_full.log. If the session restarted: `cd Target_Journal_Submission/code && nohup setsid python3 run_all.py --mode full --jobs 4 > ../results/experiment_logs/run_full.log 2>&1 &` (resumes per repeat; partial results are in results/partial/).
+2. When the grid is done: `python3 experiments/decision_analysis.py`, `python3 experiments/timing.py`, `python3 run_all.py --mode analyse`, then `cd ../manuscript && python3 build_manuscript.py`.
+3. Manuscript: template/01_front_intro_methods.md is written (Intro + Methods). TODO: template/02_results_discussion.md using {{placeholders}} from numbers_from_results.py (extend that module), then DOCX formatting (Frontiers), cover letter, 10 review rounds (REVIEW/), final audit, risk report.
+4. Early signal (quick mode, WHEAT): under cluster shift GAUSS/SCP/CV+/CQR covered ~0.79-0.85 while RACP ~0.87-0.92; under random CV RACP over-covers (~0.95, wider). SOY timing fold: no undercoverage. Report whatever the full grid shows.
