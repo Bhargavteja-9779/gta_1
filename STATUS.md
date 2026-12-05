@@ -9,8 +9,8 @@ Branch: `claude/compassionate-maxwell-n7svv0`. All work lives under `Target_Jour
 
 ## Phase log
 - [x] Environment inspected
-- [ ] Phase 0: Journal selection (in progress) — verifying PubMed received→accepted medians
-- [ ] Phase 1-2: Topic discovery / stress test
+- [x] Phase 0: Journal selected = Frontiers in Plant Science (see journal_selection/)
+- [x] Phase 1-2: Topic = relatedness-aware conformal prediction for genomic selection (supplementary/design/topic_selection.md)
 - [ ] Phase 3-5: Literature, novelty, contribution
 - [ ] Phase 6-19: Experiments
 - [ ] Phase 20-23: Figures, manuscript, audits
@@ -24,4 +24,4 @@ Branch: `claude/compassionate-maxwell-n7svv0`. All work lives under `Target_Jour
 - User constraint: verified final acceptance <= 72 days; Q1 JCR; high IF; Oxford/Frontiers fine; NOT MDPI.
 
 ## NEXT STEP
-Compute PubMed received→accepted medians for candidate journals (script: Target_Journal_Submission/journal_selection/pubmed_acceptance.py).
+Implement code package (Target_Journal_Submission/code): data loaders (SOY, RICE, WHEAT, MAIZE-H, SIM), GBLUP/PEV, conformal methods, run_all.py. Design is pre-registered in supplementary/design/research_design.md: DO NOT change hypotheses after seeing results; log any deviation in supplementary/design/deviations.md.
