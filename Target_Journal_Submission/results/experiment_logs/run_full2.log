@@ -147,3 +147,134 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [SOY__protein__GBLUP__group] rep 4 done 1105s r=0.532
 [SOY__protein__GBLUP__rand] rep 4 done 1122s r=0.728
 [SOY__protein__RKHS__rand] rep 4 done 950s r=0.719
+[SOY__protein__RKHS__group] rep 5 done 1138s r=0.493
+[SOY__protein__GBLUP__group] rep 5 done 1342s r=0.532
+[SOY__protein__RKHS__rand] rep 5 done 1150s r=0.714
+[SOY__protein__GBLUP__rand] rep 5 done 1353s r=0.726
+[SOY__protein__RKHS__group] rep 6 done 1333s r=0.517
+[SOY__protein__RKHS__rand] rep 6 done 1352s r=0.716
+[SOY__protein__GBLUP__group] rep 6 done 1580s r=0.534
+[SOY__protein__GBLUP__rand] rep 6 done 1593s r=0.731
+[SOY__protein__RKHS__group] rep 7 done 1525s r=0.506
+[SOY__protein__RKHS__rand] rep 7 done 1543s r=0.710
+[SOY__protein__GBLUP__group] rep 7 done 1799s r=0.544
+[SOY__protein__GBLUP__rand] rep 7 done 1821s r=0.729
+[SOY__protein__RKHS__group] rep 8 done 1718s r=0.482
+[SOY__protein__RKHS__rand] rep 8 done 1737s r=0.722
+[SOY__protein__GBLUP__group] rep 8 done 2028s r=0.512
+[SOY__protein__RKHS__group] rep 9 done 1899s r=0.496
+== SOY__protein__RKHS__group: done 1900s
+[SOY__protein__GBLUP__rand] rep 8 done 2042s r=0.733
+[SOY__protein__RKHS__rand] rep 9 done 1929s r=0.715
+== SOY__protein__RKHS__rand: done 1929s
+[SOY__protein__GBLUP__group] rep 9 done 2251s r=0.523
+== SOY__protein__GBLUP__group: done 2252s
+[SOY__oil__GBLUP__group] rep 0 done 222s r=0.508
+[SOY__protein__GBLUP__rand] rep 9 done 2270s r=0.730
+== SOY__protein__GBLUP__rand: done 2270s
+[SOY__oil__GBLUP__rand] rep 0 done 225s r=0.740
+[SOY__oil__RKHS__group] rep 0 done 190s r=0.473
+[SOY__oil__RKHS__rand] rep 0 done 190s r=0.719
+[SOY__oil__GBLUP__group] rep 1 done 447s r=0.491
+[SOY__oil__GBLUP__rand] rep 1 done 446s r=0.743
+[SOY__oil__RKHS__group] rep 1 done 374s r=0.468
+[SOY__oil__RKHS__rand] rep 1 done 380s r=0.721
+[SOY__oil__GBLUP__group] rep 2 done 670s r=0.498
+[SOY__oil__RKHS__group] rep 2 done 554s r=0.478
+[SOY__oil__GBLUP__rand] rep 2 done 670s r=0.746
+[SOY__oil__RKHS__rand] rep 2 done 572s r=0.723
+[SOY__oil__GBLUP__group] rep 3 done 894s r=0.517
+[SOY__oil__RKHS__group] rep 3 done 748s r=0.492
+[SOY__oil__GBLUP__rand] rep 3 done 903s r=0.747
+[SOY__oil__RKHS__rand] rep 3 done 761s r=0.721
+[SOY__oil__GBLUP__group] rep 4 done 1121s r=0.487
+[SOY__oil__RKHS__group] rep 4 done 940s r=0.469
+[SOY__oil__RKHS__rand] rep 4 done 951s r=0.729
+[SOY__oil__GBLUP__rand] rep 4 done 1123s r=0.744
+[SOY__oil__RKHS__group] rep 5 done 1122s r=0.464
+[SOY__oil__GBLUP__group] rep 5 done 1331s r=0.501
+[SOY__oil__RKHS__rand] rep 5 done 1126s r=0.713
+[SOY__oil__GBLUP__rand] rep 5 done 1339s r=0.742
+[SOY__oil__RKHS__group] rep 6 done 1302s r=0.471
+[SOY__oil__RKHS__rand] rep 6 done 1315s r=0.713
+[SOY__oil__GBLUP__group] rep 6 done 1550s r=0.481
+[SOY__oil__GBLUP__rand] rep 6 done 1564s r=0.739
+[SOY__oil__RKHS__group] rep 7 done 1495s r=0.475
+[SOY__oil__RKHS__rand] rep 7 done 1504s r=0.712
+[SOY__oil__GBLUP__group] rep 7 done 1767s r=0.509
+[SOY__oil__RKHS__group] rep 8 done 1674s r=0.464
+[SOY__oil__GBLUP__rand] rep 7 done 1786s r=0.740
+[SOY__oil__RKHS__rand] rep 8 done 1685s r=0.723
+[SOY__oil__GBLUP__group] rep 8 done 1982s r=0.492
+[SOY__oil__RKHS__group] rep 9 done 1851s r=0.445
+== SOY__oil__RKHS__group: done 1851s
+[SOY__oil__GBLUP__rand] rep 8 done 2004s r=0.745
+[SOY__oil__RKHS__rand] rep 9 done 1874s r=0.716
+== SOY__oil__RKHS__rand: done 1875s
+[SOY__oil__GBLUP__group] rep 9 done 2201s r=0.453
+== SOY__oil__GBLUP__group: done 2202s
+[SOY__oil__GBLUP__rand] rep 9 done 2227s r=0.743
+== SOY__oil__GBLUP__rand: done 2227s
+[SOY__yield__LGBM__group] rep 0 done 315s r=0.555
+[SOY__yield__LGBM__rand] rep 0 done 319s r=0.729
+[SOY__yield__MLP__group] rep 0 done 263s r=0.442
+[SOY__yield__MLP__rand] rep 0 done 261s r=0.665
+[SOY__yield__LGBM__group] rep 1 done 636s r=0.550
+[SOY__yield__MLP__group] rep 1 done 527s r=0.456
+[SOY__yield__LGBM__rand] rep 1 done 642s r=0.727
+[SOY__yield__MLP__rand] rep 1 done 519s r=0.647
+[SOY__yield__LGBM__group] rep 2 done 937s r=0.529
+[SOY__yield__MLP__group] rep 2 done 772s r=0.429
+[SOY__yield__LGBM__rand] rep 2 done 940s r=0.730
+[SOY__yield__MLP__rand] rep 2 done 778s r=0.648
+[SOY__yield__MLP__group] rep 3 done 1022s r=0.482
+[SOY__yield__LGBM__group] rep 3 done 1233s r=0.568
+[SOY__yield__MLP__rand] rep 3 done 1009s r=0.651
+[SOY__yield__LGBM__rand] rep 3 done 1238s r=0.726
+[SOY__yield__MLP__group] rep 4 done 1268s r=0.460
+== SOY__yield__MLP__group: done 1268s
+[SOY__yield__MLP__rand] rep 4 done 1245s r=0.655
+== SOY__yield__MLP__rand: done 1245s
+[SOY__yield__LGBM__group] rep 4 done 1527s r=0.526
+== SOY__yield__LGBM__group: done 1528s
+[SOY__yield__LGBM__rand] rep 4 done 1534s r=0.730
+== SOY__yield__LGBM__rand: done 1534s
+[SOY__height__LGBM__group] rep 0 done 306s r=0.400
+[SOY__height__MLP__group] rep 0 done 258s r=0.341
+[SOY__height__LGBM__rand] rep 0 done 309s r=0.723
+[SOY__height__MLP__rand] rep 0 done 267s r=0.609
+[SOY__height__MLP__group] rep 1 done 492s r=0.317
+[SOY__height__LGBM__group] rep 1 done 607s r=0.407
+[SOY__height__LGBM__rand] rep 1 done 615s r=0.722
+[SOY__height__MLP__rand] rep 1 done 528s r=0.625
+[SOY__height__MLP__group] rep 2 done 740s r=0.276
+[SOY__height__LGBM__group] rep 2 done 912s r=0.405
+[SOY__height__MLP__rand] rep 2 done 763s r=0.608
+[SOY__height__LGBM__rand] rep 2 done 917s r=0.714
+[SOY__height__MLP__group] rep 3 done 984s r=0.288
+[SOY__height__MLP__rand] rep 3 done 1004s r=0.591
+[SOY__height__LGBM__group] rep 3 done 1210s r=0.373
+[SOY__height__LGBM__rand] rep 3 done 1219s r=0.715
+[SOY__height__MLP__group] rep 4 done 1250s r=0.316
+== SOY__height__MLP__group: done 1250s
+[SOY__height__MLP__rand] rep 4 done 1265s r=0.605
+== SOY__height__MLP__rand: done 1265s
+[SOY__height__LGBM__group] rep 4 done 1501s r=0.403
+== SOY__height__LGBM__group: done 1501s
+[SOY__height__LGBM__rand] rep 4 done 1523s r=0.715
+== SOY__height__LGBM__rand: done 1523s
+[SOY__R8__LGBM__group] rep 0 done 305s r=0.315
+[SOY__R8__LGBM__rand] rep 0 done 307s r=0.723
+[SOY__R8__MLP__group] rep 0 done 269s r=0.204
+[SOY__R8__MLP__rand] rep 0 done 256s r=0.575
+[SOY__R8__LGBM__group] rep 1 done 611s r=0.340
+[SOY__R8__MLP__group] rep 1 done 510s r=0.187
+[SOY__R8__LGBM__rand] rep 1 done 614s r=0.727
+[SOY__R8__MLP__rand] rep 1 done 512s r=0.582
+[SOY__R8__LGBM__group] rep 2 done 923s r=0.377
+[SOY__R8__MLP__group] rep 2 done 768s r=0.198
+[SOY__R8__LGBM__rand] rep 2 done 927s r=0.718
+[SOY__R8__MLP__rand] rep 2 done 761s r=0.560
+[SOY__R8__MLP__group] rep 3 done 1030s r=0.249
+[SOY__R8__LGBM__group] rep 3 done 1233s r=0.383
+[SOY__R8__MLP__rand] rep 3 done 1023s r=0.543
