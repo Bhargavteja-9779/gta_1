@@ -7,3 +7,5 @@
    GBLUP and RKHS use all markers. Repeats: GBLUP/RKHS R = 10 (seeds 0–9); LightGBM/MLP R = 5 (seeds 0–4), as allowed by the design.
 
 2. **2026-12-05, after ONE timing fold (SOY yield, S-GROUP, outer fold 0) had been computed.** Full SOY (5,544 lines) costs about 120 s per outer fold (about 20 h of CPU for the full grid). Change: the main SOY dataset is a phenotype-free subsample of 60 lines per family (all 40 families retained; seed 0; n = 2,400). The full SOY data are analysed with GBLUP (R = 3 repeats, all traits, both scenarios) as a check (`SOYFULL`). This choice does not depend on the direction of the fold-0 result. That fold showed GAUSS/CV+ coverage of 0.91–0.92 and group-calibrated coverage of about 0.965; it is reported here for transparency.
+
+3. **2026-12-05, before any SOYFULL result existed.** To save compute (about 750 worker-minutes), the full-SOY check was reduced from five traits to two contrasting traits: yield (lower heritability) and R8 maturity (higher heritability). GBLUP, R = 3 repeats, both scenarios.

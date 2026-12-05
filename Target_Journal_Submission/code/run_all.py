@@ -32,7 +32,7 @@ def tasks_full():
             for pr, R in REPEATS.items():
                 for sc in ("group", "rand"):
                     T.append(dict(dataset=ds, trait=tr, predictor=pr, scenario=sc, repeats=list(range(R))))
-    for tr in TRAITS["SOY"]:
+    for tr in ("yield", "R8"):
         for sc in ("group", "rand"):
             T.append(dict(dataset="SOYFULL", trait=tr, predictor="GBLUP", scenario=sc, repeats=[0, 1, 2]))
     for ds, tr in PRIMARY.items():
