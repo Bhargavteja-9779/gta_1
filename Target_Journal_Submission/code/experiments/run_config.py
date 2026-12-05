@@ -34,7 +34,15 @@ def run(dataset, trait, predictor, scenario, repeats, alphas=(0.05, 0.1, 0.2), K
     sd_y = float(np.std(y))
     rows, points = [], {}
     t0 = time.time()
+    pdir = os.path.join(RES, "partial"); os.makedirs(pdir, exist_ok=True)
     for rep in repeats:
+        ppath = os.path.join(pdir, f"{cfg}__r{rep}.npz")
+        if os.path.exists(ppath):  # resume: repeat already finished
+            z = np.load(ppath, allow_pickle=True)
+            rows.extend(json.loads(str(z["rows"])))
+            points[rep] = {k: z[k] for k in z.files if k != "rows"}
+            continue
+        rep_rows_start = len(rows)
         rng = np.random.default_rng(rep)
         folds, Ko = make_folds(g, K_outer, "rand" if scenario == "rand" else "group", rng)
         n = len(y)
@@ -71,6 +79,7 @@ def run(dataset, trait, predictor, scenario, repeats, alphas=(0.05, 0.1, 0.2), K
         pts.update({f"{mname}__hi": hi.astype(np.float32) for (mname, a), (lo, hi) in bounds.items() if a == 0.1})
         pts.update({f"diag__{k}": v.astype(np.float32) for k, v in diag.items()}); pts["fold"] = folds.astype(np.int16)
         points[rep] = pts
+        np.savez_compressed(ppath, rows=json.dumps(rows[rep_rows_start:]), **pts)
         print(f"[{cfg}] rep {rep} done {time.time()-t0:.0f}s r={r_point:.3f}", flush=True)
     df = pd.DataFrame(rows)
     df.to_csv(os.path.join(RES, "metrics", f"{cfg}.csv"), index=False)
@@ -79,6 +88,10 @@ def run(dataset, trait, predictor, scenario, repeats, alphas=(0.05, 0.1, 0.2), K
         for k, v in pts.items():
             flat[f"r{rep}__{k}"] = v
     np.savez_compressed(os.path.join(RES, "points", f"{cfg}.npz"), **flat)
+    for rep in repeats:
+        pp = os.path.join(pdir, f"{cfg}__r{rep}.npz")
+        if os.path.exists(pp):
+            os.remove(pp)
     return df
 
 

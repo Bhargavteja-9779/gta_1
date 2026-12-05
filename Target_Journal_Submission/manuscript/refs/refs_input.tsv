@@ -1,0 +1,49 @@
+meuwissen2001	Prediction of total genetic value using genome-wide dense marker maps	Meuwissen	2001	10.1093/genetics/157.4.1819
+vanraden2008	Efficient methods to compute genomic predictions	VanRaden	2008	10.3168/jds.2007-0980
+henderson1975	Best linear unbiased estimation and prediction under a selection model	Henderson	1975	10.2307/2529430
+endelman2011	Ridge regression and other kernels for genomic selection with R package rrBLUP	Endelman	2011	10.3835/plantgenome2011.08.0024
+delos2013	Whole-genome regression and prediction methods applied to plant and animal breeding	de los Campos	2013	10.1534/genetics.112.143313
+habier2007	The impact of genetic relationship information on genome-assisted breeding values	Habier	2007	10.1534/genetics.107.081190
+pszczola2012	Reliability of direct genomic values for animals with different relationships within and to the reference population	Pszczola	2012	10.3168/jds.2011-4338
+clark2012	The importance of information on relatives for the prediction of genomic breeding values and the implications for the makeup of reference data sets in livestock breeding schemes	Clark	2012	10.1186/1297-9686-44-4
+crossa2017	Genomic selection in plant breeding: methods, models, and perspectives	Crossa	2017	10.1016/j.tplants.2017.08.011
+vovk2005	Algorithmic Learning in a Random World	Vovk	2005	10.1007/b106715
+lei2018	Distribution-free predictive inference for regression	Lei	2018	10.1080/01621459.2017.1307116
+papadopoulos2002	Inductive confidence machines for regression	Papadopoulos	2002	10.1007/3-540-36755-1_29
+barber2021	Predictive inference with the jackknife+	Barber	2021	10.1214/20-AOS1965
+romano2019	Conformalized quantile regression	Romano	2019	arxiv:1905.03222
+tibshirani2019	Conformal prediction under covariate shift	Tibshirani	2019	arxiv:1904.06019
+barber2023	Conformal prediction beyond exchangeability	Barber	2023	10.1214/23-AOS2276
+dunn2023	Distribution-free prediction sets for two-layer hierarchical models	Dunn	2023	10.1080/01621459.2022.2060112
+guan2023	Localized conformal prediction: a generalized inference framework for conformal prediction	Guan	2023	10.1093/biomet/asac040
+gibbs2025	Conformal prediction with conditional guarantees	Gibbs	2025	10.1093/jrsssb/qkaf008
+angelopoulos2023	Conformal prediction: a gentle introduction	Angelopoulos	2023	10.1561/2200000101
+jin2023	Selection by prediction with conformal p-values	Jin	2023	arxiv:2210.01408
+benjamini1995	Controlling the false discovery rate: a practical and powerful approach to multiple testing	Benjamini	1995	10.1111/j.2517-6161.1995.tb02031.x
+gneiting2007	Strictly proper scoring rules, prediction, and estimation	Gneiting	2007	10.1198/016214506000001437
+xavier2016	Assessing predictive properties of genome-wide selection in soybeans	Xavier	2016	10.1534/g3.116.032268
+song2017	Genetic characterization of the soybean nested association mapping population	Song	2017	10.3835/plantgenome2016.10.0109
+diers2018	Genetic architecture of soybean yield and agronomic traits	Diers	2018	10.1534/g3.118.200332
+zhao2011	Genome-wide association mapping reveals a rich genetic architecture of complex traits in Oryza sativa	Zhao	2011	10.1038/ncomms1467
+crossa2010	Prediction of genetic values of quantitative traits in plant breeding using pedigree and molecular markers	Crossa	2010	10.1534/genetics.110.118521
+technow2014	Genome properties and prospects of genomic prediction of hybrid performance in a breeding program of maize	Technow	2014	10.1534/genetics.114.165860
+wimmer2012	synbreed: a framework for the analysis of genomic prediction data using R	Wimmer	2012	10.1093/bioinformatics/bts335
+perez2014	Genome-wide regression and prediction with the BGLR statistical package	Pérez	2014	10.1534/genetics.114.164442
+covarrubias2016	Genome-assisted prediction of quantitative traits using the R package sommer	Covarrubias-Pazaran	2016	10.1371/journal.pone.0156744
+gianola2008	Reproducing kernel Hilbert spaces regression methods for genomic assisted prediction of quantitative traits	Gianola	2008	10.1534/genetics.107.084285
+azodi2019	Benchmarking parametric and machine learning models for genomic prediction of complex traits	Azodi	2019	10.1534/g3.119.400498
+montesinos2021	A review of deep learning applications for genomic selection	Montesinos-López	2021	10.1186/s12864-020-07319-x
+werner2020	How population structure impacts genomic selection accuracy in cross-validation: implications for practical breeding	Werner	2020	10.3389/fpls.2020.592977
+sesame2026	Calibrated genomic selection: split-conformal prediction intervals for deep and linear genomic prediction in simulated sesame (Sesamum indicum L.) panels		2026	10.3389/fpls.2026.2021142
+selaware2026	Selection-aware metrics provide complementary decision-level information in plant genomic prediction		2026	10.3389/fpls.2026.1951182
+kang2008	Efficient control of population structure in model organism association mapping	Kang	2008	10.1534/genetics.107.080101
+patterson1971	Recovery of inter-block information when block sizes are unequal	Patterson	1971	10.1093/biomet/58.3.545
+daetwyler2013	Genomic prediction in animals and plants: simulation of data, validation, reporting, and benchmarking	Daetwyler	2013	10.1534/genetics.112.147983
+riedelsheimer2013	Genomic predictability of interconnected biparental maize populations	Riedelsheimer	2013	10.1534/genetics.113.150227
+rincent2012	Maximizing the reliability of genomic selection by optimizing the calibration set of reference individuals: comparison of methods in two diverse groups of maize inbreds (Zea mays L.)	Rincent	2012	10.1534/genetics.112.141473
+heffner2009	Genomic selection for crop improvement	Heffner	2009	10.2135/cropsci2008.08.0512
+holm1979	A simple sequentially rejective multiple test procedure	Holm	1979	
+kerby2014	The simple difference formula: an approach to teaching nonparametric correlation	Kerby	2014	10.2466/11.IT.3.1
+ke2017	LightGBM: a highly efficient gradient boosting decision tree	Ke	2017	
+pedregosa2011	Scikit-learn: machine learning in Python	Pedregosa	2011	
+tabpfn2026	Is the Bitter Lesson coming to genomic prediction? An untuned tabular foundation model matches or beats specialized methods		2026	10.64898/2026.11.03.764067

@@ -93,7 +93,9 @@ if __name__ == "__main__":
         from src.data.download import main as download
         download()
         T = tasks_quick() if a.mode == "quick" else tasks_full()
-        T.sort(key=lambda t: -COST.get(t["dataset"].split("_k")[0], 1) * len(t["repeats"]) * (1 if t["predictor"] in ("LGBM", "MLP") else 1.2))
+        # main grid first (most expensive first for load balance), robustness next, full-SOY check last
+        T.sort(key=lambda t: (t["dataset"] == "SOYFULL", bool(t.get("tag")) or "_k" in t["dataset"],
+                              -COST.get(t["dataset"].split("_k")[0], 1) * len(t["repeats"])))
         print(f"{len(T)} configurations", flush=True)
         with Pool(a.jobs) as pool:
             for name, status in pool.imap_unordered(_run, T):
