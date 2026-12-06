@@ -467,3 +467,714 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [SIM__testcross_yield__RKHS__rand] rep 8 done 195s r=0.493
 [SIM__testcross_yield__RKHS__rand] rep 9 done 215s r=0.499
 == SIM__testcross_yield__RKHS__rand: done 215s
+[MAIZEH__grain_yield__LGBM__group] rep 0 done 197s r=0.793
+[MAIZEH__grain_yield__LGBM__rand] rep 0 done 198s r=0.863
+[MAIZEH__grain_yield__MLP__group] rep 0 done 151s r=0.765
+[MAIZEH__grain_yield__MLP__rand] rep 0 done 160s r=0.847
+[MAIZEH__grain_yield__LGBM__group] rep 1 done 401s r=0.796
+[MAIZEH__grain_yield__MLP__group] rep 1 done 302s r=0.788
+[MAIZEH__grain_yield__LGBM__rand] rep 1 done 398s r=0.862
+[MAIZEH__grain_yield__MLP__rand] rep 1 done 311s r=0.837
+[MAIZEH__grain_yield__MLP__group] rep 2 done 454s r=0.798
+[MAIZEH__grain_yield__MLP__rand] rep 2 done 468s r=0.844
+[MAIZEH__grain_yield__LGBM__group] rep 2 done 600s r=0.804
+[MAIZEH__grain_yield__LGBM__rand] rep 2 done 596s r=0.862
+[MAIZEH__grain_yield__MLP__group] rep 3 done 600s r=0.771
+[MAIZEH__grain_yield__MLP__rand] rep 3 done 618s r=0.840
+[MAIZEH__grain_yield__LGBM__group] rep 3 done 800s r=0.773
+[MAIZEH__grain_yield__LGBM__rand] rep 3 done 802s r=0.864
+[MAIZEH__grain_yield__MLP__group] rep 4 done 744s r=0.788
+== MAIZEH__grain_yield__MLP__group: done 745s
+[MAIZEH__grain_yield__MLP__rand] rep 4 done 772s r=0.854
+== MAIZEH__grain_yield__MLP__rand: done 772s
+[MAIZEH__grain_yield__LGBM__group] rep 4 done 998s r=0.792
+== MAIZEH__grain_yield__LGBM__group: done 998s
+[MAIZEH__grain_yield__LGBM__rand] rep 4 done 997s r=0.865
+== MAIZEH__grain_yield__LGBM__rand: done 998s
+[MAIZEH__grain_moisture__LGBM__group] rep 0 done 201s r=0.789
+[MAIZEH__grain_moisture__LGBM__rand] rep 0 done 200s r=0.917
+[MAIZEH__grain_moisture__MLP__group] rep 0 done 180s r=0.785
+[MAIZEH__grain_moisture__MLP__rand] rep 0 done 175s r=0.908
+[MAIZEH__grain_moisture__LGBM__group] rep 1 done 405s r=0.810
+[MAIZEH__grain_moisture__LGBM__rand] rep 1 done 406s r=0.920
+[MAIZEH__grain_moisture__MLP__group] rep 1 done 350s r=0.782
+[MAIZEH__grain_moisture__MLP__rand] rep 1 done 353s r=0.910
+[MAIZEH__grain_moisture__LGBM__group] rep 2 done 614s r=0.815
+[MAIZEH__grain_moisture__LGBM__rand] rep 2 done 611s r=0.916
+[MAIZEH__grain_moisture__MLP__group] rep 2 done 522s r=0.797
+[MAIZEH__grain_moisture__MLP__rand] rep 2 done 538s r=0.908
+[MAIZEH__grain_moisture__LGBM__group] rep 3 done 824s r=0.807
+[MAIZEH__grain_moisture__MLP__group] rep 3 done 701s r=0.817
+[MAIZEH__grain_moisture__LGBM__rand] rep 3 done 824s r=0.915
+[MAIZEH__grain_moisture__MLP__rand] rep 3 done 717s r=0.913
+[MAIZEH__grain_moisture__MLP__group] rep 4 done 870s r=0.801
+== MAIZEH__grain_moisture__MLP__group: done 871s
+[MAIZEH__grain_moisture__LGBM__group] rep 4 done 1032s r=0.812
+== MAIZEH__grain_moisture__LGBM__group: done 1032s
+[MAIZEH__grain_moisture__MLP__rand] rep 4 done 878s r=0.910
+== MAIZEH__grain_moisture__MLP__rand: done 879s
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 0 done 42s r=0.265
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 0 done 40s r=0.648
+[MAIZEH__grain_moisture__LGBM__rand] rep 4 done 1025s r=0.916
+== MAIZEH__grain_moisture__LGBM__rand: done 1025s
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 0 done 38s r=0.233
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 1 done 89s r=0.275
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 1 done 85s r=0.675
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 0 done 41s r=0.664
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 1 done 79s r=0.234
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 2 done 132s r=0.265
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 1 done 83s r=0.685
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 2 done 128s r=0.650
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 2 done 114s r=0.233
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 3 done 149s r=0.234
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 2 done 123s r=0.661
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 3 done 175s r=0.275
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 3 done 170s r=0.670
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 4 done 189s r=0.234
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 3 done 164s r=0.683
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 4 done 219s r=0.275
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 4 done 215s r=0.680
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 5 done 226s r=0.234
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 4 done 203s r=0.692
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 5 done 262s r=0.275
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 5 done 257s r=0.655
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 6 done 266s r=0.233
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 5 done 243s r=0.669
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 6 done 304s r=0.265
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 6 done 301s r=0.657
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 7 done 301s r=0.234
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 6 done 280s r=0.661
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 7 done 345s r=0.275
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 7 done 342s r=0.648
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 8 done 335s r=0.229
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 7 done 315s r=0.661
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 8 done 388s r=0.266
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 8 done 383s r=0.655
+[RICE__Flowering_time_at_Arkansas__RKHS__group] rep 9 done 372s r=0.233
+== RICE__Flowering_time_at_Arkansas__RKHS__group: done 372s
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 8 done 351s r=0.668
+[RICE__Flowering_time_at_Arkansas__GBLUP__rand] rep 9 done 426s r=0.654
+== RICE__Flowering_time_at_Arkansas__GBLUP__rand: done 426s
+[RICE__Flowering_time_at_Arkansas__GBLUP__group] rep 9 done 434s r=0.265
+== RICE__Flowering_time_at_Arkansas__GBLUP__group: done 434s
+[RICE__Plant_height__GBLUP__group] rep 0 done 44s r=0.489
+[RICE__Flowering_time_at_Arkansas__RKHS__rand] rep 9 done 394s r=0.667
+== RICE__Flowering_time_at_Arkansas__RKHS__rand: done 394s
+[RICE__Plant_height__RKHS__group] rep 0 done 39s r=0.439
+[RICE__Plant_height__GBLUP__rand] rep 0 done 44s r=0.751
+[RICE__Plant_height__GBLUP__group] rep 1 done 86s r=0.478
+[RICE__Plant_height__RKHS__rand] rep 0 done 41s r=0.753
+[RICE__Plant_height__RKHS__group] rep 1 done 76s r=0.464
+[RICE__Plant_height__GBLUP__rand] rep 1 done 87s r=0.758
+[RICE__Plant_height__RKHS__rand] rep 1 done 78s r=0.758
+[RICE__Plant_height__GBLUP__group] rep 2 done 128s r=0.489
+[RICE__Plant_height__RKHS__group] rep 2 done 116s r=0.439
+[RICE__Plant_height__RKHS__rand] rep 2 done 114s r=0.742
+[RICE__Plant_height__GBLUP__rand] rep 2 done 131s r=0.741
+[RICE__Plant_height__GBLUP__group] rep 3 done 174s r=0.478
+[RICE__Plant_height__RKHS__group] rep 3 done 159s r=0.464
+[RICE__Plant_height__RKHS__rand] rep 3 done 152s r=0.741
+[RICE__Plant_height__GBLUP__rand] rep 3 done 174s r=0.739
+[RICE__Plant_height__GBLUP__group] rep 4 done 217s r=0.478
+[RICE__Plant_height__RKHS__group] rep 4 done 199s r=0.464
+[RICE__Plant_height__RKHS__rand] rep 4 done 191s r=0.733
+[RICE__Plant_height__GBLUP__rand] rep 4 done 215s r=0.737
+[RICE__Plant_height__GBLUP__group] rep 5 done 257s r=0.478
+[RICE__Plant_height__RKHS__group] rep 5 done 241s r=0.464
+[RICE__Plant_height__RKHS__rand] rep 5 done 235s r=0.744
+[RICE__Plant_height__GBLUP__rand] rep 5 done 259s r=0.745
+[RICE__Plant_height__GBLUP__group] rep 6 done 302s r=0.489
+[RICE__Plant_height__RKHS__group] rep 6 done 284s r=0.439
+[RICE__Plant_height__RKHS__rand] rep 6 done 275s r=0.753
+[RICE__Plant_height__GBLUP__rand] rep 6 done 303s r=0.751
+[RICE__Plant_height__GBLUP__group] rep 7 done 344s r=0.478
+[RICE__Plant_height__RKHS__group] rep 7 done 325s r=0.464
+[RICE__Plant_height__RKHS__rand] rep 7 done 319s r=0.757
+[RICE__Plant_height__GBLUP__rand] rep 7 done 347s r=0.759
+[RICE__Plant_height__GBLUP__group] rep 8 done 386s r=0.495
+[RICE__Plant_height__RKHS__group] rep 8 done 362s r=0.493
+[RICE__Plant_height__RKHS__rand] rep 8 done 356s r=0.758
+[RICE__Plant_height__GBLUP__rand] rep 8 done 387s r=0.754
+[RICE__Plant_height__GBLUP__group] rep 9 done 429s r=0.489
+== RICE__Plant_height__GBLUP__group: done 429s
+[RICE__Plant_height__RKHS__group] rep 9 done 401s r=0.439
+== RICE__Plant_height__RKHS__group: done 401s
+[RICE__Plant_height__RKHS__rand] rep 9 done 396s r=0.741
+== RICE__Plant_height__RKHS__rand: done 396s
+[RICE__Plant_height__GBLUP__rand] rep 9 done 429s r=0.741
+== RICE__Plant_height__GBLUP__rand: done 429s
+[RICE__Seed_length__GBLUP__group] rep 0 done 38s r=0.477
+[RICE__Seed_length__RKHS__group] rep 0 done 36s r=0.456
+[RICE__Seed_length__GBLUP__rand] rep 0 done 42s r=0.742
+[RICE__Seed_length__RKHS__rand] rep 0 done 35s r=0.747
+[RICE__Seed_length__GBLUP__group] rep 1 done 78s r=0.483
+[RICE__Seed_length__RKHS__group] rep 1 done 74s r=0.455
+[RICE__Seed_length__GBLUP__rand] rep 1 done 84s r=0.743
+[RICE__Seed_length__RKHS__rand] rep 1 done 72s r=0.749
+[RICE__Seed_length__GBLUP__group] rep 2 done 120s r=0.477
+[RICE__Seed_length__RKHS__group] rep 2 done 112s r=0.456
+[RICE__Seed_length__GBLUP__rand] rep 2 done 124s r=0.724
+[RICE__Seed_length__RKHS__rand] rep 2 done 108s r=0.730
+[RICE__Seed_length__GBLUP__group] rep 3 done 160s r=0.483
+[RICE__Seed_length__RKHS__group] rep 3 done 149s r=0.455
+[RICE__Seed_length__GBLUP__rand] rep 3 done 168s r=0.743
+[RICE__Seed_length__RKHS__rand] rep 3 done 145s r=0.743
+[RICE__Seed_length__GBLUP__group] rep 4 done 203s r=0.483
+[RICE__Seed_length__RKHS__group] rep 4 done 188s r=0.455
+[RICE__Seed_length__RKHS__rand] rep 4 done 183s r=0.745
+[RICE__Seed_length__GBLUP__rand] rep 4 done 213s r=0.746
+[RICE__Seed_length__RKHS__group] rep 5 done 224s r=0.455
+[RICE__Seed_length__GBLUP__group] rep 5 done 245s r=0.483
+[RICE__Seed_length__RKHS__rand] rep 5 done 222s r=0.741
+[RICE__Seed_length__GBLUP__rand] rep 5 done 260s r=0.743
+[RICE__Seed_length__RKHS__group] rep 6 done 266s r=0.456
+[RICE__Seed_length__GBLUP__group] rep 6 done 288s r=0.477
+[RICE__Seed_length__RKHS__rand] rep 6 done 262s r=0.736
+[RICE__Seed_length__GBLUP__rand] rep 6 done 306s r=0.735
+[RICE__Seed_length__RKHS__group] rep 7 done 306s r=0.455
+[RICE__Seed_length__GBLUP__group] rep 7 done 330s r=0.483
+[RICE__Seed_length__RKHS__rand] rep 7 done 302s r=0.761
+[RICE__Seed_length__RKHS__group] rep 8 done 343s r=0.482
+[RICE__Seed_length__GBLUP__rand] rep 7 done 352s r=0.766
+[RICE__Seed_length__GBLUP__group] rep 8 done 372s r=0.537
+[RICE__Seed_length__RKHS__rand] rep 8 done 340s r=0.743
+[RICE__Seed_length__RKHS__group] rep 9 done 381s r=0.456
+== RICE__Seed_length__RKHS__group: done 381s
+[RICE__Seed_length__GBLUP__rand] rep 8 done 396s r=0.738
+[RICE__Seed_length__GBLUP__group] rep 9 done 414s r=0.477
+== RICE__Seed_length__GBLUP__group: done 414s
+[RICE__Seed_length__RKHS__rand] rep 9 done 378s r=0.729
+== RICE__Seed_length__RKHS__rand: done 378s
+[RICE__Panicle_length__GBLUP__group] rep 0 done 41s r=0.445
+[RICE__Seed_length__GBLUP__rand] rep 9 done 439s r=0.732
+== RICE__Seed_length__GBLUP__rand: done 439s
+[RICE__Panicle_length__RKHS__group] rep 0 done 35s r=0.484
+[RICE__Panicle_length__GBLUP__rand] rep 0 done 42s r=0.671
+[RICE__Panicle_length__GBLUP__group] rep 1 done 83s r=0.432
+[RICE__Panicle_length__RKHS__group] rep 1 done 68s r=0.458
+[RICE__Panicle_length__RKHS__rand] rep 0 done 39s r=0.677
+[RICE__Panicle_length__GBLUP__rand] rep 1 done 82s r=0.671
+[RICE__Panicle_length__RKHS__group] rep 2 done 106s r=0.484
+[RICE__Panicle_length__GBLUP__group] rep 2 done 126s r=0.445
+[RICE__Panicle_length__RKHS__rand] rep 1 done 77s r=0.680
+[RICE__Panicle_length__GBLUP__rand] rep 2 done 126s r=0.662
+[RICE__Panicle_length__RKHS__group] rep 3 done 143s r=0.458
+[RICE__Panicle_length__RKHS__rand] rep 2 done 117s r=0.673
+[RICE__Panicle_length__GBLUP__group] rep 3 done 169s r=0.432
+[RICE__Panicle_length__GBLUP__rand] rep 3 done 168s r=0.650
+[RICE__Panicle_length__RKHS__group] rep 4 done 179s r=0.458
+[RICE__Panicle_length__RKHS__rand] rep 3 done 156s r=0.659
+[RICE__Panicle_length__GBLUP__group] rep 4 done 211s r=0.432
+[RICE__Panicle_length__GBLUP__rand] rep 4 done 209s r=0.651
+[RICE__Panicle_length__RKHS__group] rep 5 done 214s r=0.458
+[RICE__Panicle_length__RKHS__rand] rep 4 done 193s r=0.659
+[RICE__Panicle_length__GBLUP__group] rep 5 done 252s r=0.432
+[RICE__Panicle_length__RKHS__group] rep 6 done 247s r=0.484
+[RICE__Panicle_length__GBLUP__rand] rep 5 done 249s r=0.670
+[RICE__Panicle_length__RKHS__rand] rep 5 done 232s r=0.677
+[RICE__Panicle_length__GBLUP__group] rep 6 done 293s r=0.445
+[RICE__Panicle_length__RKHS__group] rep 7 done 280s r=0.458
+[RICE__Panicle_length__GBLUP__rand] rep 6 done 289s r=0.654
+[RICE__Panicle_length__RKHS__rand] rep 6 done 271s r=0.658
+[RICE__Panicle_length__GBLUP__group] rep 7 done 332s r=0.432
+[RICE__Panicle_length__RKHS__group] rep 8 done 317s r=0.438
+[RICE__Panicle_length__GBLUP__rand] rep 7 done 330s r=0.650
+[RICE__Panicle_length__RKHS__rand] rep 7 done 310s r=0.656
+[RICE__Panicle_length__RKHS__group] rep 9 done 352s r=0.484
+== RICE__Panicle_length__RKHS__group: done 352s
+[RICE__Panicle_length__GBLUP__group] rep 8 done 371s r=0.418
+[RICE__Panicle_length__GBLUP__rand] rep 8 done 369s r=0.666
+[RICE__Panicle_length__RKHS__rand] rep 8 done 348s r=0.671
+[RICE__Panicle_length__GBLUP__group] rep 9 done 411s r=0.445
+== RICE__Panicle_length__GBLUP__group: done 411s
+[RICE__Amylose_content__GBLUP__group] rep 0 done 42s r=0.625
+[RICE__Panicle_length__GBLUP__rand] rep 9 done 408s r=0.623
+== RICE__Panicle_length__GBLUP__rand: done 408s
+[RICE__Panicle_length__RKHS__rand] rep 9 done 387s r=0.633
+== RICE__Panicle_length__RKHS__rand: done 387s
+[RICE__Amylose_content__GBLUP__group] rep 1 done 83s r=0.629
+[RICE__Amylose_content__GBLUP__rand] rep 0 done 45s r=0.792
+[RICE__Amylose_content__RKHS__group] rep 0 done 38s r=0.623
+[RICE__Amylose_content__RKHS__rand] rep 0 done 43s r=0.806
+[RICE__Amylose_content__GBLUP__group] rep 2 done 125s r=0.625
+[RICE__Amylose_content__GBLUP__rand] rep 1 done 88s r=0.803
+[RICE__Amylose_content__RKHS__group] rep 1 done 75s r=0.626
+[RICE__Amylose_content__RKHS__rand] rep 1 done 83s r=0.818
+[RICE__Amylose_content__GBLUP__group] rep 3 done 167s r=0.629
+[RICE__Amylose_content__RKHS__group] rep 2 done 117s r=0.623
+[RICE__Amylose_content__GBLUP__rand] rep 2 done 134s r=0.789
+[RICE__Amylose_content__RKHS__rand] rep 2 done 125s r=0.802
+[RICE__Amylose_content__GBLUP__group] rep 4 done 210s r=0.629
+[RICE__Amylose_content__RKHS__group] rep 3 done 157s r=0.626
+[RICE__Amylose_content__GBLUP__rand] rep 3 done 179s r=0.811
+[RICE__Amylose_content__RKHS__rand] rep 3 done 169s r=0.823
+[RICE__Amylose_content__RKHS__group] rep 4 done 196s r=0.626
+[RICE__Amylose_content__GBLUP__group] rep 5 done 252s r=0.629
+[RICE__Amylose_content__GBLUP__rand] rep 4 done 226s r=0.800
+[RICE__Amylose_content__RKHS__rand] rep 4 done 211s r=0.818
+[RICE__Amylose_content__RKHS__group] rep 5 done 235s r=0.626
+[RICE__Amylose_content__GBLUP__group] rep 6 done 298s r=0.625
+[RICE__Amylose_content__GBLUP__rand] rep 5 done 277s r=0.797
+[RICE__Amylose_content__RKHS__rand] rep 5 done 258s r=0.804
+[RICE__Amylose_content__RKHS__group] rep 6 done 280s r=0.623
+[RICE__Amylose_content__GBLUP__group] rep 7 done 346s r=0.629
+[RICE__Amylose_content__GBLUP__rand] rep 6 done 324s r=0.777
+[RICE__Amylose_content__RKHS__rand] rep 6 done 301s r=0.793
+[RICE__Amylose_content__RKHS__group] rep 7 done 321s r=0.626
+[RICE__Amylose_content__GBLUP__group] rep 8 done 390s r=0.630
+[RICE__Amylose_content__GBLUP__rand] rep 7 done 369s r=0.810
+[RICE__Amylose_content__RKHS__rand] rep 7 done 346s r=0.821
+[RICE__Amylose_content__RKHS__group] rep 8 done 361s r=0.626
+[RICE__Amylose_content__GBLUP__group] rep 9 done 435s r=0.625
+== RICE__Amylose_content__GBLUP__group: done 435s
+[WHEAT__yield_E1__GBLUP__group] rep 0 done 18s r=0.097
+[RICE__Amylose_content__RKHS__group] rep 9 done 399s r=0.623
+== RICE__Amylose_content__RKHS__group: done 399s
+[RICE__Amylose_content__RKHS__rand] rep 8 done 388s r=0.774
+[RICE__Amylose_content__GBLUP__rand] rep 8 done 416s r=0.768
+[WHEAT__yield_E1__GBLUP__group] rep 1 done 36s r=0.087
+[WHEAT__yield_E1__GBLUP__rand] rep 0 done 18s r=0.473
+[WHEAT__yield_E1__GBLUP__group] rep 2 done 54s r=0.057
+[WHEAT__yield_E1__GBLUP__rand] rep 1 done 36s r=0.474
+[RICE__Amylose_content__RKHS__rand] rep 9 done 430s r=0.807
+== RICE__Amylose_content__RKHS__rand: done 430s
+[WHEAT__yield_E1__RKHS__group] rep 0 done 5s r=0.171
+[RICE__Amylose_content__GBLUP__rand] rep 9 done 462s r=0.796
+== RICE__Amylose_content__GBLUP__rand: done 463s
+[WHEAT__yield_E1__GBLUP__group] rep 3 done 73s r=0.100
+[WHEAT__yield_E1__RKHS__group] rep 1 done 9s r=0.149
+[WHEAT__yield_E1__RKHS__rand] rep 0 done 5s r=0.555
+[WHEAT__yield_E1__GBLUP__rand] rep 2 done 54s r=0.481
+[WHEAT__yield_E1__RKHS__group] rep 2 done 14s r=0.125
+[WHEAT__yield_E1__RKHS__rand] rep 1 done 9s r=0.561
+[WHEAT__yield_E1__RKHS__group] rep 3 done 18s r=0.157
+[WHEAT__yield_E1__RKHS__rand] rep 2 done 14s r=0.553
+[WHEAT__yield_E1__RKHS__group] rep 4 done 23s r=0.151
+[WHEAT__yield_E1__RKHS__rand] rep 3 done 18s r=0.577
+[WHEAT__yield_E1__GBLUP__group] rep 4 done 90s r=0.079
+[WHEAT__yield_E1__RKHS__group] rep 5 done 27s r=0.174
+[WHEAT__yield_E1__GBLUP__rand] rep 3 done 72s r=0.512
+[WHEAT__yield_E1__RKHS__rand] rep 4 done 23s r=0.568
+[WHEAT__yield_E1__RKHS__group] rep 6 done 32s r=0.125
+[WHEAT__yield_E1__RKHS__rand] rep 5 done 27s r=0.554
+[WHEAT__yield_E1__RKHS__group] rep 7 done 36s r=0.155
+[WHEAT__yield_E1__RKHS__rand] rep 6 done 32s r=0.565
+[WHEAT__yield_E1__RKHS__group] rep 8 done 41s r=0.129
+[WHEAT__yield_E1__RKHS__rand] rep 7 done 36s r=0.572
+[WHEAT__yield_E1__GBLUP__group] rep 5 done 108s r=0.128
+[WHEAT__yield_E1__RKHS__group] rep 9 done 45s r=0.153
+== WHEAT__yield_E1__RKHS__group: done 45s
+[WHEAT__yield_E1__RKHS__rand] rep 8 done 40s r=0.583
+[WHEAT__yield_E1__GBLUP__rand] rep 4 done 90s r=0.492
+[WHEAT__yield_E1__RKHS__rand] rep 9 done 45s r=0.548
+== WHEAT__yield_E1__RKHS__rand: done 45s
+[WHEAT__yield_E1__GBLUP__group] rep 6 done 126s r=0.057
+[WHEAT__yield_E1__GBLUP__rand] rep 5 done 108s r=0.491
+[WHEAT__yield_E2__GBLUP__group] rep 0 done 18s r=0.386
+[WHEAT__yield_E2__GBLUP__rand] rep 0 done 18s r=0.459
+[WHEAT__yield_E1__GBLUP__group] rep 7 done 144s r=0.085
+[WHEAT__yield_E2__GBLUP__group] rep 1 done 37s r=0.380
+[WHEAT__yield_E1__GBLUP__rand] rep 6 done 127s r=0.478
+[WHEAT__yield_E2__GBLUP__rand] rep 1 done 36s r=0.480
+[WHEAT__yield_E1__GBLUP__group] rep 8 done 162s r=0.059
+[WHEAT__yield_E1__GBLUP__rand] rep 7 done 145s r=0.500
+[WHEAT__yield_E2__GBLUP__group] rep 2 done 55s r=0.397
+[WHEAT__yield_E2__GBLUP__rand] rep 2 done 54s r=0.435
+[WHEAT__yield_E1__GBLUP__group] rep 9 done 180s r=0.087
+== WHEAT__yield_E1__GBLUP__group: done 180s
+[WHEAT__yield_E2__GBLUP__group] rep 3 done 73s r=0.400
+[WHEAT__yield_E1__GBLUP__rand] rep 8 done 163s r=0.502
+[WHEAT__yield_E2__RKHS__group] rep 0 done 5s r=0.360
+[WHEAT__yield_E2__GBLUP__rand] rep 3 done 72s r=0.468
+[WHEAT__yield_E2__RKHS__group] rep 1 done 10s r=0.352
+[WHEAT__yield_E2__RKHS__group] rep 2 done 15s r=0.363
+[WHEAT__yield_E2__RKHS__group] rep 3 done 20s r=0.369
+[WHEAT__yield_E1__GBLUP__rand] rep 9 done 181s r=0.477
+== WHEAT__yield_E1__GBLUP__rand: done 181s
+[WHEAT__yield_E2__GBLUP__group] rep 4 done 92s r=0.360
+[WHEAT__yield_E2__RKHS__group] rep 4 done 24s r=0.323
+[WHEAT__yield_E2__RKHS__rand] rep 0 done 5s r=0.451
+[WHEAT__yield_E2__GBLUP__rand] rep 4 done 91s r=0.495
+[WHEAT__yield_E2__RKHS__group] rep 5 done 29s r=0.349
+[WHEAT__yield_E2__RKHS__rand] rep 1 done 9s r=0.495
+[WHEAT__yield_E2__RKHS__group] rep 6 done 34s r=0.363
+[WHEAT__yield_E2__RKHS__rand] rep 2 done 15s r=0.436
+[WHEAT__yield_E2__RKHS__group] rep 7 done 40s r=0.339
+[WHEAT__yield_E2__RKHS__rand] rep 3 done 20s r=0.475
+[WHEAT__yield_E2__GBLUP__group] rep 5 done 111s r=0.385
+[WHEAT__yield_E2__RKHS__group] rep 8 done 45s r=0.338
+[WHEAT__yield_E2__RKHS__rand] rep 4 done 25s r=0.504
+[WHEAT__yield_E2__GBLUP__rand] rep 5 done 112s r=0.513
+[WHEAT__yield_E2__RKHS__group] rep 9 done 50s r=0.343
+== WHEAT__yield_E2__RKHS__group: done 50s
+[WHEAT__yield_E2__RKHS__rand] rep 5 done 30s r=0.515
+[WHEAT__yield_E2__RKHS__rand] rep 6 done 36s r=0.487
+[WHEAT__yield_E2__GBLUP__group] rep 6 done 129s r=0.397
+[WHEAT__yield_E2__RKHS__rand] rep 7 done 41s r=0.489
+[WHEAT__yield_E2__GBLUP__rand] rep 6 done 131s r=0.478
+[WHEAT__yield_E2__RKHS__rand] rep 8 done 46s r=0.476
+[WHEAT__yield_E3__GBLUP__group] rep 0 done 20s r=0.211
+[WHEAT__yield_E2__RKHS__rand] rep 9 done 51s r=0.460
+== WHEAT__yield_E2__RKHS__rand: done 51s
+[WHEAT__yield_E2__GBLUP__group] rep 7 done 148s r=0.369
+[WHEAT__yield_E2__GBLUP__rand] rep 7 done 151s r=0.477
+[WHEAT__yield_E3__GBLUP__group] rep 1 done 39s r=0.196
+[WHEAT__yield_E3__GBLUP__rand] rep 0 done 18s r=0.348
+[WHEAT__yield_E2__GBLUP__group] rep 8 done 167s r=0.385
+[WHEAT__yield_E2__GBLUP__rand] rep 8 done 169s r=0.451
+[WHEAT__yield_E3__GBLUP__group] rep 2 done 58s r=0.211
+[WHEAT__yield_E3__GBLUP__rand] rep 1 done 37s r=0.360
+[WHEAT__yield_E2__GBLUP__group] rep 9 done 185s r=0.377
+== WHEAT__yield_E2__GBLUP__group: done 185s
+[WHEAT__yield_E3__RKHS__group] rep 0 done 5s r=0.207
+[WHEAT__yield_E2__GBLUP__rand] rep 9 done 188s r=0.453
+== WHEAT__yield_E2__GBLUP__rand: done 188s
+[WHEAT__yield_E3__RKHS__group] rep 1 done 10s r=0.204
+[WHEAT__yield_E3__RKHS__rand] rep 0 done 5s r=0.376
+[WHEAT__yield_E3__GBLUP__group] rep 3 done 77s r=0.204
+[WHEAT__yield_E3__GBLUP__rand] rep 2 done 56s r=0.363
+[WHEAT__yield_E3__RKHS__group] rep 2 done 15s r=0.210
+[WHEAT__yield_E3__RKHS__rand] rep 1 done 10s r=0.401
+[WHEAT__yield_E3__RKHS__group] rep 3 done 20s r=0.217
+[WHEAT__yield_E3__RKHS__rand] rep 2 done 15s r=0.383
+[WHEAT__yield_E3__RKHS__group] rep 4 done 25s r=0.171
+[WHEAT__yield_E3__RKHS__rand] rep 3 done 21s r=0.383
+[WHEAT__yield_E3__RKHS__group] rep 5 done 30s r=0.198
+[WHEAT__yield_E3__GBLUP__group] rep 4 done 95s r=0.183
+[WHEAT__yield_E3__GBLUP__rand] rep 3 done 76s r=0.346
+[WHEAT__yield_E3__RKHS__rand] rep 4 done 27s r=0.407
+[WHEAT__yield_E3__RKHS__group] rep 6 done 36s r=0.210
+[WHEAT__yield_E3__RKHS__rand] rep 5 done 32s r=0.401
+[WHEAT__yield_E3__RKHS__group] rep 7 done 41s r=0.206
+[WHEAT__yield_E3__RKHS__rand] rep 6 done 36s r=0.402
+[WHEAT__yield_E3__RKHS__group] rep 8 done 46s r=0.213
+[WHEAT__yield_E3__RKHS__rand] rep 7 done 41s r=0.425
+[WHEAT__yield_E3__GBLUP__group] rep 5 done 114s r=0.194
+[WHEAT__yield_E3__RKHS__group] rep 9 done 51s r=0.201
+== WHEAT__yield_E3__RKHS__group: done 51s
+[WHEAT__yield_E3__GBLUP__rand] rep 4 done 95s r=0.374
+[WHEAT__yield_E3__RKHS__rand] rep 8 done 46s r=0.412
+[WHEAT__yield_E3__RKHS__rand] rep 9 done 51s r=0.409
+== WHEAT__yield_E3__RKHS__rand: done 51s
+[WHEAT__yield_E3__GBLUP__group] rep 6 done 134s r=0.211
+[WHEAT__yield_E4__GBLUP__group] rep 0 done 19s r=0.235
+[WHEAT__yield_E3__GBLUP__rand] rep 5 done 114s r=0.366
+[WHEAT__yield_E4__GBLUP__rand] rep 0 done 21s r=0.412
+[WHEAT__yield_E3__GBLUP__group] rep 7 done 154s r=0.205
+[WHEAT__yield_E4__GBLUP__group] rep 1 done 40s r=0.311
+[WHEAT__yield_E3__GBLUP__rand] rep 6 done 135s r=0.366
+[WHEAT__yield_E4__GBLUP__rand] rep 1 done 39s r=0.445
+[WHEAT__yield_E3__GBLUP__group] rep 8 done 174s r=0.226
+[WHEAT__yield_E3__GBLUP__rand] rep 7 done 153s r=0.373
+[WHEAT__yield_E4__GBLUP__group] rep 2 done 60s r=0.263
+[WHEAT__yield_E4__GBLUP__rand] rep 2 done 58s r=0.438
+[WHEAT__yield_E3__GBLUP__group] rep 9 done 191s r=0.203
+== WHEAT__yield_E3__GBLUP__group: done 191s
+[WHEAT__yield_E4__GBLUP__group] rep 3 done 77s r=0.283
+[WHEAT__yield_E3__GBLUP__rand] rep 8 done 171s r=0.359
+[WHEAT__yield_E4__RKHS__group] rep 0 done 5s r=0.304
+[WHEAT__yield_E4__GBLUP__rand] rep 3 done 77s r=0.483
+[WHEAT__yield_E4__RKHS__group] rep 1 done 9s r=0.359
+[WHEAT__yield_E4__RKHS__group] rep 2 done 14s r=0.324
+[WHEAT__yield_E4__RKHS__group] rep 3 done 19s r=0.346
+[WHEAT__yield_E3__GBLUP__rand] rep 9 done 189s r=0.375
+== WHEAT__yield_E3__GBLUP__rand: done 190s
+[WHEAT__yield_E4__GBLUP__group] rep 4 done 96s r=0.284
+[WHEAT__yield_E4__RKHS__group] rep 4 done 24s r=0.339
+[WHEAT__yield_E4__RKHS__rand] rep 0 done 5s r=0.485
+[WHEAT__yield_E4__GBLUP__rand] rep 4 done 96s r=0.456
+[WHEAT__yield_E4__RKHS__group] rep 5 done 29s r=0.342
+[WHEAT__yield_E4__RKHS__rand] rep 1 done 10s r=0.512
+[WHEAT__yield_E4__RKHS__group] rep 6 done 34s r=0.324
+[WHEAT__yield_E4__RKHS__rand] rep 2 done 15s r=0.493
+[WHEAT__yield_E4__RKHS__rand] rep 3 done 20s r=0.539
+[WHEAT__yield_E4__RKHS__group] rep 7 done 39s r=0.339
+[WHEAT__yield_E4__GBLUP__group] rep 5 done 116s r=0.277
+[WHEAT__yield_E4__RKHS__rand] rep 4 done 24s r=0.505
+[WHEAT__yield_E4__RKHS__group] rep 8 done 44s r=0.328
+[WHEAT__yield_E4__GBLUP__rand] rep 5 done 116s r=0.475
+[WHEAT__yield_E4__RKHS__rand] rep 5 done 29s r=0.533
+[WHEAT__yield_E4__RKHS__group] rep 9 done 48s r=0.306
+== WHEAT__yield_E4__RKHS__group: done 48s
+[WHEAT__yield_E4__RKHS__rand] rep 6 done 33s r=0.508
+[WHEAT__yield_E4__RKHS__rand] rep 7 done 38s r=0.528
+[WHEAT__yield_E4__GBLUP__group] rep 6 done 134s r=0.263
+[WHEAT__yield_E4__RKHS__rand] rep 8 done 42s r=0.504
+[WHEAT__yield_E4__GBLUP__rand] rep 6 done 135s r=0.452
+[WHEAT__yield_E4__RKHS__rand] rep 9 done 47s r=0.520
+== WHEAT__yield_E4__RKHS__rand: done 47s
+[WHEAT__yield_E4__GBLUP__group] rep 7 done 155s r=0.277
+[WHEAT__yield_E4__GBLUP__rand] rep 7 done 155s r=0.461
+[WHEAT__yield_E4__GBLUP__group] rep 8 done 178s r=0.268
+[WHEAT__yield_E4__GBLUP__rand] rep 8 done 175s r=0.429
+[SIM__testcross_yield__LGBM__group] rep 0 done 71s r=0.415
+[WHEAT__yield_E4__GBLUP__group] rep 9 done 199s r=0.256
+== WHEAT__yield_E4__GBLUP__group: done 199s
+[WHEAT__yield_E4__GBLUP__rand] rep 9 done 198s r=0.474
+== WHEAT__yield_E4__GBLUP__rand: done 198s
+[SIM__testcross_yield__LGBM__rand] rep 0 done 71s r=0.454
+[SIM__testcross_yield__MLP__group] rep 0 done 46s r=0.287
+[SIM__testcross_yield__MLP__rand] rep 0 done 45s r=0.415
+[SIM__testcross_yield__LGBM__group] rep 1 done 134s r=0.413
+[SIM__testcross_yield__LGBM__rand] rep 1 done 135s r=0.436
+[SIM__testcross_yield__MLP__group] rep 1 done 83s r=0.350
+[SIM__testcross_yield__MLP__rand] rep 1 done 84s r=0.419
+[SIM__testcross_yield__MLP__group] rep 2 done 118s r=0.349
+[SIM__testcross_yield__LGBM__group] rep 2 done 197s r=0.402
+[SIM__testcross_yield__MLP__rand] rep 2 done 124s r=0.418
+[SIM__testcross_yield__LGBM__rand] rep 2 done 200s r=0.459
+[SIM__testcross_yield__MLP__group] rep 3 done 160s r=0.371
+[SIM__testcross_yield__MLP__rand] rep 3 done 165s r=0.375
+[SIM__testcross_yield__LGBM__group] rep 3 done 259s r=0.425
+[SIM__testcross_yield__MLP__group] rep 4 done 201s r=0.363
+== SIM__testcross_yield__MLP__group: done 201s
+[SIM__testcross_yield__LGBM__rand] rep 3 done 261s r=0.456
+[SIM__testcross_yield__MLP__rand] rep 4 done 203s r=0.379
+== SIM__testcross_yield__MLP__rand: done 203s
+[SIM__testcross_yield__LGBM__group] rep 4 done 322s r=0.393
+== SIM__testcross_yield__LGBM__group: done 322s
+[RICE__Flowering_time_at_Arkansas__LGBM__group] rep 0 done 57s r=0.266
+[SIM__testcross_yield__LGBM__rand] rep 4 done 325s r=0.446
+== SIM__testcross_yield__LGBM__rand: done 325s
+[RICE__Flowering_time_at_Arkansas__LGBM__rand] rep 0 done 61s r=0.670
+[RICE__Flowering_time_at_Arkansas__MLP__group] rep 0 done 37s r=0.114
+[RICE__Flowering_time_at_Arkansas__MLP__rand] rep 0 done 36s r=0.520
+[RICE__Flowering_time_at_Arkansas__LGBM__group] rep 1 done 117s r=0.234
+[RICE__Flowering_time_at_Arkansas__MLP__group] rep 1 done 73s r=0.128
+[RICE__Flowering_time_at_Arkansas__LGBM__rand] rep 1 done 127s r=0.683
+[RICE__Flowering_time_at_Arkansas__MLP__rand] rep 1 done 84s r=0.535
+[RICE__Flowering_time_at_Arkansas__MLP__group] rep 2 done 120s r=0.216
+[RICE__Flowering_time_at_Arkansas__LGBM__group] rep 2 done 182s r=0.259
+[RICE__Flowering_time_at_Arkansas__MLP__rand] rep 2 done 126s r=0.512
+[RICE__Flowering_time_at_Arkansas__LGBM__rand] rep 2 done 193s r=0.677
+[RICE__Flowering_time_at_Arkansas__MLP__group] rep 3 done 157s r=0.167
+[RICE__Flowering_time_at_Arkansas__MLP__rand] rep 3 done 166s r=0.529
+[RICE__Flowering_time_at_Arkansas__MLP__group] rep 4 done 193s r=0.241
+== RICE__Flowering_time_at_Arkansas__MLP__group: done 193s
+[RICE__Flowering_time_at_Arkansas__LGBM__group] rep 3 done 241s r=0.282
+[RICE__Flowering_time_at_Arkansas__LGBM__rand] rep 3 done 255s r=0.669
+[RICE__Flowering_time_at_Arkansas__MLP__rand] rep 4 done 201s r=0.514
+== RICE__Flowering_time_at_Arkansas__MLP__rand: done 201s
+[RICE__Plant_height__LGBM__group] rep 0 done 57s r=0.463
+[RICE__Flowering_time_at_Arkansas__LGBM__group] rep 4 done 301s r=0.256
+== RICE__Flowering_time_at_Arkansas__LGBM__group: done 301s
+[RICE__Flowering_time_at_Arkansas__LGBM__rand] rep 4 done 314s r=0.686
+== RICE__Flowering_time_at_Arkansas__LGBM__rand: done 314s
+[RICE__Plant_height__LGBM__rand] rep 0 done 62s r=0.703
+[RICE__Plant_height__MLP__group] rep 0 done 38s r=0.291
+[RICE__Plant_height__LGBM__group] rep 1 done 114s r=0.409
+[RICE__Plant_height__MLP__rand] rep 0 done 39s r=0.578
+[RICE__Plant_height__MLP__group] rep 1 done 74s r=0.354
+[RICE__Plant_height__LGBM__rand] rep 1 done 121s r=0.708
+[RICE__Plant_height__MLP__rand] rep 1 done 75s r=0.544
+[RICE__Plant_height__LGBM__group] rep 2 done 169s r=0.471
+[RICE__Plant_height__MLP__group] rep 2 done 112s r=0.361
+[RICE__Plant_height__MLP__rand] rep 2 done 111s r=0.564
+[RICE__Plant_height__LGBM__rand] rep 2 done 178s r=0.691
+[RICE__Plant_height__MLP__group] rep 3 done 147s r=0.396
+[RICE__Plant_height__LGBM__group] rep 3 done 223s r=0.436
+[RICE__Plant_height__MLP__rand] rep 3 done 147s r=0.593
+[RICE__Plant_height__MLP__group] rep 4 done 185s r=0.216
+== RICE__Plant_height__MLP__group: done 185s
+[RICE__Plant_height__MLP__rand] rep 4 done 183s r=0.603
+== RICE__Plant_height__MLP__rand: done 184s
+[RICE__Plant_height__LGBM__rand] rep 3 done 237s r=0.693
+[RICE__Plant_height__LGBM__group] rep 4 done 277s r=0.433
+== RICE__Plant_height__LGBM__group: done 277s
+[RICE__Seed_length__LGBM__group] rep 0 done 55s r=0.417
+[RICE__Seed_length__MLP__group] rep 0 done 38s r=0.228
+[RICE__Seed_length__LGBM__rand] rep 0 done 58s r=0.729
+[RICE__Plant_height__LGBM__rand] rep 4 done 297s r=0.675
+== RICE__Plant_height__LGBM__rand: done 297s
+[RICE__Seed_length__MLP__group] rep 1 done 79s r=0.329
+[RICE__Seed_length__LGBM__group] rep 1 done 111s r=0.365
+[RICE__Seed_length__MLP__rand] rep 0 done 41s r=0.603
+[RICE__Seed_length__LGBM__rand] rep 1 done 117s r=0.725
+[RICE__Seed_length__MLP__group] rep 2 done 118s r=0.255
+[RICE__Seed_length__MLP__rand] rep 1 done 79s r=0.628
+[RICE__Seed_length__LGBM__group] rep 2 done 167s r=0.360
+[RICE__Seed_length__MLP__group] rep 3 done 152s r=0.226
+[RICE__Seed_length__LGBM__rand] rep 2 done 174s r=0.696
+[RICE__Seed_length__MLP__rand] rep 2 done 118s r=0.556
+[RICE__Seed_length__LGBM__group] rep 3 done 225s r=0.381
+[RICE__Seed_length__MLP__group] rep 4 done 195s r=0.309
+== RICE__Seed_length__MLP__group: done 195s
+[RICE__Seed_length__MLP__rand] rep 3 done 159s r=0.609
+[RICE__Seed_length__LGBM__rand] rep 3 done 236s r=0.708
+[RICE__Seed_length__MLP__rand] rep 4 done 198s r=0.638
+== RICE__Seed_length__MLP__rand: done 198s
+[RICE__Panicle_length__LGBM__group] rep 0 done 54s r=0.368
+[RICE__Seed_length__LGBM__group] rep 4 done 281s r=0.372
+== RICE__Seed_length__LGBM__group: done 281s
+[RICE__Seed_length__LGBM__rand] rep 4 done 294s r=0.716
+== RICE__Seed_length__LGBM__rand: done 294s
+[RICE__Panicle_length__MLP__group] rep 0 done 37s r=0.274
+[RICE__Panicle_length__LGBM__rand] rep 0 done 57s r=0.649
+[RICE__Panicle_length__LGBM__group] rep 1 done 109s r=0.314
+[RICE__Panicle_length__MLP__rand] rep 0 done 39s r=0.527
+[RICE__Panicle_length__MLP__group] rep 1 done 76s r=0.291
+[RICE__Panicle_length__MLP__rand] rep 1 done 79s r=0.553
+[RICE__Panicle_length__LGBM__group] rep 2 done 166s r=0.339
+[RICE__Panicle_length__LGBM__rand] rep 1 done 117s r=0.629
+[RICE__Panicle_length__MLP__group] rep 2 done 115s r=0.373
+[RICE__Panicle_length__MLP__group] rep 3 done 149s r=0.395
+[RICE__Panicle_length__MLP__rand] rep 2 done 117s r=0.529
+[RICE__Panicle_length__LGBM__group] rep 3 done 222s r=0.346
+[RICE__Panicle_length__LGBM__rand] rep 2 done 172s r=0.627
+[RICE__Panicle_length__MLP__rand] rep 3 done 152s r=0.525
+[RICE__Panicle_length__MLP__group] rep 4 done 189s r=0.197
+== RICE__Panicle_length__MLP__group: done 189s
+[RICE__Panicle_length__MLP__rand] rep 4 done 187s r=0.467
+== RICE__Panicle_length__MLP__rand: done 187s
+[RICE__Panicle_length__LGBM__group] rep 4 done 277s r=0.331
+== RICE__Panicle_length__LGBM__group: done 277s
+[RICE__Panicle_length__LGBM__rand] rep 3 done 228s r=0.624
+[RICE__Amylose_content__LGBM__group] rep 0 done 58s r=0.597
+[RICE__Amylose_content__MLP__group] rep 0 done 47s r=0.551
+[RICE__Panicle_length__LGBM__rand] rep 4 done 284s r=0.653
+== RICE__Panicle_length__LGBM__rand: done 284s
+[RICE__Amylose_content__LGBM__rand] rep 0 done 63s r=0.769
+[RICE__Amylose_content__LGBM__group] rep 1 done 117s r=0.585
+[RICE__Amylose_content__MLP__group] rep 1 done 90s r=0.535
+[RICE__Amylose_content__MLP__rand] rep 0 done 43s r=0.688
+[RICE__Amylose_content__LGBM__rand] rep 1 done 127s r=0.785
+[RICE__Amylose_content__MLP__group] rep 2 done 131s r=0.550
+[RICE__Amylose_content__MLP__rand] rep 1 done 85s r=0.708
+[RICE__Amylose_content__LGBM__group] rep 2 done 178s r=0.593
+[RICE__Amylose_content__MLP__group] rep 3 done 168s r=0.613
+[RICE__Amylose_content__MLP__rand] rep 2 done 125s r=0.687
+[RICE__Amylose_content__LGBM__rand] rep 2 done 190s r=0.765
+[RICE__Amylose_content__LGBM__group] rep 3 done 237s r=0.592
+[RICE__Amylose_content__MLP__group] rep 4 done 208s r=0.501
+== RICE__Amylose_content__MLP__group: done 208s
+[RICE__Amylose_content__MLP__rand] rep 3 done 167s r=0.657
+[WHEAT__yield_E1__LGBM__group] rep 0 done 37s r=0.213
+[RICE__Amylose_content__LGBM__rand] rep 3 done 255s r=0.788
+[RICE__Amylose_content__LGBM__group] rep 4 done 300s r=0.591
+== RICE__Amylose_content__LGBM__group: done 300s
+[RICE__Amylose_content__MLP__rand] rep 4 done 212s r=0.622
+== RICE__Amylose_content__MLP__rand: done 212s
+[WHEAT__yield_E1__LGBM__group] rep 1 done 76s r=0.184
+[WHEAT__yield_E1__MLP__group] rep 0 done 30s r=0.126
+[WHEAT__yield_E1__LGBM__rand] rep 0 done 38s r=0.534
+[RICE__Amylose_content__LGBM__rand] rep 4 done 317s r=0.790
+== RICE__Amylose_content__LGBM__rand: done 317s
+[WHEAT__yield_E1__LGBM__group] rep 2 done 114s r=0.168
+[WHEAT__yield_E1__MLP__group] rep 1 done 53s r=0.118
+[WHEAT__yield_E1__MLP__rand] rep 0 done 26s r=0.453
+[WHEAT__yield_E1__LGBM__rand] rep 1 done 77s r=0.554
+[WHEAT__yield_E1__MLP__group] rep 2 done 78s r=0.077
+[WHEAT__yield_E1__LGBM__group] rep 3 done 152s r=0.179
+[WHEAT__yield_E1__MLP__rand] rep 1 done 51s r=0.406
+[WHEAT__yield_E1__MLP__group] rep 3 done 103s r=0.049
+[WHEAT__yield_E1__LGBM__rand] rep 2 done 114s r=0.518
+[WHEAT__yield_E1__MLP__rand] rep 2 done 78s r=0.416
+[WHEAT__yield_E1__LGBM__group] rep 4 done 187s r=0.122
+== WHEAT__yield_E1__LGBM__group: done 187s
+[WHEAT__yield_E1__MLP__group] rep 4 done 129s r=0.024
+== WHEAT__yield_E1__MLP__group: done 129s
+[WHEAT__yield_E1__MLP__rand] rep 3 done 103s r=0.448
+[WHEAT__yield_E1__LGBM__rand] rep 3 done 152s r=0.567
+[WHEAT__yield_E2__LGBM__group] rep 0 done 37s r=0.332
+[WHEAT__yield_E2__LGBM__rand] rep 0 done 38s r=0.413
+[WHEAT__yield_E1__MLP__rand] rep 4 done 133s r=0.488
+== WHEAT__yield_E1__MLP__rand: done 133s
+[WHEAT__yield_E1__LGBM__rand] rep 4 done 190s r=0.558
+== WHEAT__yield_E1__LGBM__rand: done 190s
+[WHEAT__yield_E2__LGBM__group] rep 1 done 74s r=0.330
+[WHEAT__yield_E2__LGBM__rand] rep 1 done 77s r=0.485
+[WHEAT__yield_E2__MLP__group] rep 0 done 29s r=0.237
+[WHEAT__yield_E2__MLP__rand] rep 0 done 28s r=0.319
+[WHEAT__yield_E2__MLP__group] rep 1 done 51s r=0.238
+[WHEAT__yield_E2__MLP__rand] rep 1 done 49s r=0.384
+[WHEAT__yield_E2__LGBM__group] rep 2 done 113s r=0.316
+[WHEAT__yield_E2__LGBM__rand] rep 2 done 115s r=0.427
+[WHEAT__yield_E2__MLP__group] rep 2 done 71s r=0.186
+[WHEAT__yield_E2__MLP__rand] rep 2 done 67s r=0.276
+[WHEAT__yield_E2__MLP__group] rep 3 done 95s r=0.218
+[WHEAT__yield_E2__LGBM__group] rep 3 done 151s r=0.321
+[WHEAT__yield_E2__MLP__rand] rep 3 done 91s r=0.311
+[WHEAT__yield_E2__LGBM__rand] rep 3 done 154s r=0.433
+[WHEAT__yield_E2__MLP__group] rep 4 done 115s r=0.057
+== WHEAT__yield_E2__MLP__group: done 115s
+[WHEAT__yield_E2__MLP__rand] rep 4 done 117s r=0.439
+== WHEAT__yield_E2__MLP__rand: done 117s
+[WHEAT__yield_E2__LGBM__group] rep 4 done 187s r=0.240
+== WHEAT__yield_E2__LGBM__group: done 187s
+[WHEAT__yield_E2__LGBM__rand] rep 4 done 192s r=0.475
+== WHEAT__yield_E2__LGBM__rand: done 192s
+[WHEAT__yield_E3__LGBM__group] rep 0 done 37s r=0.185
+[WHEAT__yield_E3__MLP__group] rep 0 done 24s r=0.200
+[WHEAT__yield_E3__LGBM__rand] rep 0 done 37s r=0.378
+[WHEAT__yield_E3__MLP__rand] rep 0 done 28s r=0.268
+[WHEAT__yield_E3__MLP__group] rep 1 done 50s r=0.165
+[WHEAT__yield_E3__LGBM__group] rep 1 done 75s r=0.230
+[WHEAT__yield_E3__MLP__rand] rep 1 done 47s r=0.264
+[WHEAT__yield_E3__LGBM__rand] rep 1 done 75s r=0.407
+[WHEAT__yield_E3__MLP__group] rep 2 done 71s r=0.081
+[WHEAT__yield_E3__MLP__rand] rep 2 done 67s r=0.290
+[WHEAT__yield_E3__LGBM__group] rep 2 done 112s r=0.223
+[WHEAT__yield_E3__MLP__group] rep 3 done 91s r=0.127
+[WHEAT__yield_E3__MLP__rand] rep 3 done 92s r=0.310
+[WHEAT__yield_E3__LGBM__rand] rep 2 done 113s r=0.355
+[WHEAT__yield_E3__MLP__group] rep 4 done 110s r=0.011
+== WHEAT__yield_E3__MLP__group: done 110s
+[WHEAT__yield_E3__MLP__rand] rep 4 done 109s r=0.272
+== WHEAT__yield_E3__MLP__rand: done 109s
+[WHEAT__yield_E3__LGBM__group] rep 3 done 149s r=0.228
+[WHEAT__yield_E3__LGBM__rand] rep 3 done 150s r=0.387
+[WHEAT__yield_E4__LGBM__group] rep 0 done 36s r=0.268
+[WHEAT__yield_E4__LGBM__rand] rep 0 done 36s r=0.476
+[WHEAT__yield_E3__LGBM__group] rep 4 done 184s r=0.187
+== WHEAT__yield_E3__LGBM__group: done 184s
+[WHEAT__yield_E3__LGBM__rand] rep 4 done 188s r=0.414
+== WHEAT__yield_E3__LGBM__rand: done 188s
+[WHEAT__yield_E4__LGBM__group] rep 1 done 71s r=0.277
+[WHEAT__yield_E4__MLP__group] rep 0 done 23s r=0.178
+[WHEAT__yield_E4__LGBM__rand] rep 1 done 72s r=0.520
+[WHEAT__yield_E4__MLP__rand] rep 0 done 25s r=0.342
+[WHEAT__yield_E4__MLP__group] rep 1 done 43s r=0.148
+[WHEAT__yield_E4__LGBM__group] rep 2 done 107s r=0.231
+[WHEAT__yield_E4__MLP__group] rep 2 done 61s r=0.151
+[WHEAT__yield_E4__LGBM__rand] rep 2 done 108s r=0.474
+[WHEAT__yield_E4__MLP__rand] rep 1 done 49s r=0.381
+[WHEAT__yield_E4__MLP__group] rep 3 done 82s r=0.225
+[WHEAT__yield_E4__MLP__rand] rep 2 done 73s r=0.399
+[WHEAT__yield_E4__LGBM__group] rep 3 done 144s r=0.271
+[WHEAT__yield_E4__LGBM__rand] rep 3 done 144s r=0.513
+[WHEAT__yield_E4__MLP__group] rep 4 done 103s r=0.170
+== WHEAT__yield_E4__MLP__group: done 103s
+[WHEAT__yield_E4__MLP__rand] rep 3 done 101s r=0.428
+[WHEAT__yield_E4__LGBM__group] rep 4 done 180s r=0.289
+== WHEAT__yield_E4__LGBM__group: done 180s
+[WHEAT__yield_E4__LGBM__rand] rep 4 done 180s r=0.502
+== WHEAT__yield_E4__LGBM__rand: done 180s
+[WHEAT__yield_E4__MLP__rand] rep 4 done 124s r=0.421
+== WHEAT__yield_E4__MLP__rand: done 124s
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 0 done 84s r=0.480
+[SOY__yield__GBLUP__group__markers500] rep 0 done 80s r=0.549
+[SOY__yield__GBLUP__group__markers1000] rep 0 done 112s r=0.592
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 1 done 168s r=0.533
+[SOY__yield__GBLUP__group__markers500] rep 1 done 166s r=0.559
+[SOY__yield__GBLUP__group__Kinner3] rep 0 done 159s r=0.605
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 2 done 253s r=0.492
+[SOY__yield__GBLUP__group__markers1000] rep 1 done 230s r=0.605
+[SOY__yield__GBLUP__group__markers500] rep 2 done 255s r=0.542
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 3 done 336s r=0.489
+[SOY__yield__GBLUP__group__Kinner3] rep 1 done 319s r=0.612
+[SOY__yield__GBLUP__group__markers500] rep 3 done 340s r=0.537
+[SOY__yield__GBLUP__group__markers1000] rep 2 done 347s r=0.583
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 4 done 420s r=0.532
+[SOY__yield__GBLUP__group__markers500] rep 4 done 424s r=0.547
+[SOY__yield__GBLUP__group__markers1000] rep 3 done 466s r=0.590
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 5 done 511s r=0.493
+[SOY__yield__GBLUP__group__Kinner3] rep 2 done 481s r=0.598
+[SOY__yield__GBLUP__group__markers500] rep 5 done 509s r=0.562
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 6 done 597s r=0.432
+[SOY__yield__GBLUP__group__markers1000] rep 4 done 577s r=0.575
+[SOY__yield__GBLUP__group__markers500] rep 6 done 594s r=0.535
+[SOY__yield__GBLUP__group__Kinner3] rep 3 done 638s r=0.598
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 7 done 683s r=0.377
+[SOY__yield__GBLUP__group__markers500] rep 7 done 679s r=0.520
+[SOY__yield__GBLUP__group__markers1000] rep 5 done 694s r=0.592
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 8 done 771s r=0.488
