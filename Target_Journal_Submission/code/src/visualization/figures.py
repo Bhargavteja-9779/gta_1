@@ -68,10 +68,10 @@ def fig_relatedness_shift():
             f = os.path.join(RES, "points", f"{ds}__{tr}__GBLUP__{sc}.npz")
             if not os.path.exists(f):
                 continue
-            z = np.load(f, allow_pickle=True); v = z["r0__diag__rho_max"] if "r0__diag__rho_max" in z.files else z["r0__diag__rmax"]
+            z = np.load(f, allow_pickle=True); v = z["r0__diag__rho_max"]
             ax.hist(v, bins=30, density=True, histtype="stepfilled", alpha=0.45, color=col, label={"rand": "random CV", "group": "new groups"}[sc])
             ax.hist(v, bins=30, density=True, histtype="step", lw=0.8, color=col)
-        ax.set_title(DSL[ds]); ax.set_xlabel("max relationship (corr.)\nto training set"); ax.grid(axis="y")
+        ax.set_title(DSL[ds]); ax.set_xlabel("max relationship\n(correlation scale)"); ax.grid(axis="y")
     axs[0].set_ylabel("density"); axs[0].legend(frameon=False, loc="upper left")
     save(fig, "Figure2_relatedness_shift")
 
@@ -105,7 +105,7 @@ def fig_coverage_main(d):
 
 
 # ---------------------------------------------------------------- Figure 4: coverage vs relatedness quintile (GBLUP)
-def fig_coverage_vs_relatedness():
+def fig_coverage_vs_relatedness(key="rmax", name="Figure4_coverage_vs_relatedness"):
     meths = ["GAUSS", "SCP", "CVplus", "CQR", "RACP"]
     fig, axs = plt.subplots(2, 5, figsize=(180 * MM, 80 * MM), sharey=True)
     tr = {"SOY": "yield", "RICE": "Flowering_time_at_Arkansas", "WHEAT": "yield_E1", "MAIZEH": "grain_yield", "SIM": "testcross_yield"}
@@ -121,7 +121,7 @@ def fig_coverage_vs_relatedness():
                     if f"r{reps[0]}__{m}__lo" not in z.files:
                         continue
                     for r in reps:
-                        rm = z[f"r{r}__diag__rmax"]; q = np.quantile(rm, [0.2, 0.4, 0.6, 0.8]); b = np.digitize(rm, q)
+                        rm = z[f"r{r}__diag__{key}"]; q = np.quantile(rm, [0.2, 0.4, 0.6, 0.8]); b = np.digitize(rm, q)
                         cv = (y >= z[f"r{r}__{m}__lo"]) & (y <= z[f"r{r}__{m}__hi"])
                         curves[m].append([cv[b == k].mean() for k in range(5)])
             ax.axhline(0.9, color="#191919", lw=0.6, ls="--")
@@ -137,8 +137,7 @@ def fig_coverage_vs_relatedness():
     for a in axs.flat:
         for h_, l_ in zip(*a.get_legend_handles_labels()): hl.setdefault(l_, h_)
     fig.legend(list(hl.values()), list(hl.keys()), loc="upper center", ncol=5, frameon=False, bbox_to_anchor=(0.5, 1.05))
-    fig.text(0.5, -0.08, "GBLUP point predictor; curves averaged over all traits and repeats of each dataset.", ha="center", fontsize=6, color="#666666")
-    save(fig, "Figure4_coverage_vs_relatedness")
+    save(fig, name)
 
 
 # ---------------------------------------------------------------- Figure 5: efficiency (width & interval score)
@@ -279,6 +278,8 @@ def main():
     if not os.path.exists(os.path.join(RES, "config_means.csv")):
         return
     d = cm()
+    try: fig_coverage_vs_relatedness("rho_max", "FigureS3_coverage_vs_relatedness_corr")
+    except Exception as e: print("FAILED S3", e)
     for f in (fig_relatedness_shift, fig_coverage_vs_relatedness, fig_group_coverage, fig_decision_efficiency):
         try: f()
         except Exception as e: print("FAILED", f.__name__, e)

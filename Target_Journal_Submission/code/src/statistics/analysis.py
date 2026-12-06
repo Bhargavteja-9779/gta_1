@@ -131,18 +131,23 @@ def slopes_and_bootstrap():
         for mth in ["GAUSS", "SCP", "CVplus", "CQR", "LWCP", "RACP", "A_noPEV", "A_noGroup"]:
             if f"r{reps[0]}__{mth}__lo" not in z.files:
                 continue
-            cov, rel, grp = [], [], []
-            for r in reps:
-                lo, hi = z[f"r{r}__{mth}__lo"], z[f"r{r}__{mth}__hi"]; rm = z[f"r{r}__diag__rmax"]
-                cov.append((y >= lo) & (y <= hi)); rel.append((rm - rm.mean()) / rm.std()); grp.append(groups)
-            cov = np.concatenate(cov).astype(float); rel = np.concatenate(rel); grp = np.concatenate(grp)
-            try:
-                fit = sm.GLM(cov, sm.add_constant(rel), family=sm.families.Binomial()).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(grp)[0]})
-                b, se = float(fit.params[1]), float(fit.bse[1])
-            except Exception:
-                b, se = np.nan, np.nan
-            res["slopes"].append(dict(config=cfg, dataset=ds, trait=trait, scenario=rest, method=mth, slope=b, se_cluster=se,
-                                      ci95=[b - 1.96 * se, b + 1.96 * se]))
+            for measure, key in (("raw", "rmax"), ("corr", "rho_max")):
+                if f"r{reps[0]}__diag__{key}" not in z.files:
+                    continue
+                cov, rel, grp, lowq = [], [], [], []
+                for r in reps:
+                    lo, hi = z[f"r{r}__{mth}__lo"], z[f"r{r}__{mth}__hi"]; rm = z[f"r{r}__diag__{key}"]
+                    c_ = (y >= lo) & (y <= hi)
+                    cov.append(c_); rel.append((rm - rm.mean()) / rm.std()); grp.append(groups)
+                    lowq.append(c_[rm <= np.quantile(rm, 0.2)].mean())
+                cov = np.concatenate(cov).astype(float); rel = np.concatenate(rel); grp = np.concatenate(grp)
+                try:
+                    fit = sm.GLM(cov, sm.add_constant(rel), family=sm.families.Binomial()).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(grp)[0]})
+                    b, se = float(fit.params[1]), float(fit.bse[1])
+                except Exception:
+                    b, se = np.nan, np.nan
+                res["slopes"].append(dict(config=cfg, dataset=ds, trait=trait, scenario=rest, method=mth, measure=measure, slope=b, se_cluster=se,
+                                          ci95=[b - 1.96 * se, b + 1.96 * se], cov_lowest_quintile=float(np.mean(lowq))))
             ug, inv = np.unique(grp, return_inverse=True)
             sums = np.bincount(inv, cov); cnts = np.bincount(inv)
             idx = RNG.integers(0, len(ug), (2000, len(ug)))

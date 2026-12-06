@@ -7,7 +7,7 @@
  {
   "label": "Figure 2.",
   "file": "Figure2_relatedness_shift",
-  "caption": "Relatedness of candidates to the training set under the two scenarios. Distribution of each candidate's maximum genomic relationship to any training line, expressed as a correlation of VanRaden relationships with allele frequencies from the training fold, under random cross-validation (grey) and new-group cross-validation (blue). Shown for the primary trait of each dataset and the first outer partition."
+  "caption": "Relatedness of candidates to the training set under the two scenarios. Distribution of each candidate's maximum relationship to any training line on the correlation scale, G(x,j)/√[G(x,x)G(j,j)], computed from VanRaden relationships with allele frequencies estimated in the training fold, under random cross-validation (grey) and new-group cross-validation (blue). Shown for the primary trait of each dataset and the first outer partition. The correlation scale removes differences in self-relationship (inbreeding) between candidates."
  },
  {
   "label": "Figure 3.",
@@ -17,7 +17,7 @@
  {
   "label": "Figure 4.",
   "file": "Figure4_coverage_vs_relatedness",
-  "caption": "Coverage of 90% intervals by quintile of relatedness to the training set (1 = least related) for the GBLUP point predictor, averaged over all traits and repeats of each dataset, under random cross-validation (top) and new-group cross-validation (bottom)."
+  "caption": "Coverage of 90% intervals by quintile of the pre-specified relatedness measure (maximum VanRaden relationship to the training set; 1 = least related) for the GBLUP point predictor, averaged over all traits and repeats of each dataset, under random cross-validation (top) and new-group cross-validation (bottom). Supplementary Figure S3 shows the same analysis with the correlation-scaled relationship."
  },
  {
   "label": "Figure 5.",
@@ -48,5 +48,10 @@
   "label": "Supplementary Figure S2.",
   "file": "FigureS2_point_accuracy",
   "caption": "Predictive ability (Pearson correlation between predicted and observed phenotypes) of the four point predictors under random and new-group cross-validation."
+ },
+ {
+  "label": "Supplementary Figure S3.",
+  "file": "FigureS3_coverage_vs_relatedness_corr",
+  "caption": "As Figure 4, but with relatedness measured as the maximum relationship on the correlation scale (post hoc sensitivity analysis)."
  }
 ]

@@ -69,11 +69,15 @@ def extra_numbers(RES, TAB, TS, cm, st, main):
     # relatedness slopes (cluster-robust logistic, GBLUP points)
     sl = pd.DataFrame(st.get("relatedness", {}).get("slopes", []))
     if len(sl):
+        if "measure" not in sl: sl["measure"] = "raw"
         sl["pos"] = [c[0] > 0 for c in sl.ci95]; sl["neg"] = [c[1] < 0 for c in sl.ci95]
         N["SL_nconf"] = sl.config.nunique()
-        for (sc, m), g in sl.groupby(["scenario", "method"]):
-            N[f"SL_{sc}_{m}_med"] = f"{g.slope.median():.2f}"; N[f"SL_{sc}_{m}_pos"] = int(g.pos.sum())
-            N[f"SL_{sc}_{m}_neg"] = int(g.neg.sum()); N[f"SL_{sc}_{m}_n"] = len(g)
+        for (meas, sc, m), g in sl.groupby(["measure", "scenario", "method"]):
+            pre = "SL" if meas == "raw" else "SLC"
+            N[f"{pre}_{sc}_{m}_med"] = f"{g.slope.median():.2f}"; N[f"{pre}_{sc}_{m}_pos"] = int(g.pos.sum())
+            N[f"{pre}_{sc}_{m}_neg"] = int(g.neg.sum()); N[f"{pre}_{sc}_{m}_n"] = len(g)
+            if "cov_lowest_quintile" in g:
+                N[f"LQ{'' if meas == 'raw' else 'C'}_{sc}_{m}"] = f3(g.cov_lowest_quintile.median())
     # alpha sensitivity
     a = cm[(cm.tag == "") & cm.dataset.isin(["SOY", "RICE", "WHEAT", "MAIZEH", "SIM"])]
     for (sc, al, m), g in a.groupby(["scenario", "alpha", "method"]):
@@ -121,6 +125,29 @@ def extra_numbers(RES, TAB, TS, cm, st, main):
         N["AM_sd_lo"], N["AM_sd_hi"] = f2(min(sds)), f2(max(sds)); N["AM_n_low"] = int((z < -2.5).sum())
     except Exception as e:
         print("amylose stats failed", e)
+    # coverage by relatedness quintile (GBLUP, all traits, both measures) - same computation as Figure 4 / S3
+    import glob
+    for key, pre in (("rmax", "Q"), ("rho_max", "QC")):
+        for sc in ("rand", "group"):
+            for ds in ("SOY", "RICE", "WHEAT", "MAIZEH", "SIM"):
+                curves = {}
+                for f in sorted(glob.glob(os.path.join(RES, "points", f"{ds}__*__GBLUP__{sc}.npz"))):
+                    z = np.load(f, allow_pickle=True); y = z["y"]
+                    reps = sorted({int(k.split("__")[0][1:]) for k in z.files if k.startswith("r") and "__" in k})
+                    for m in ("GAUSS", "SCP", "CVplus", "CQR", "RACP"):
+                        if f"r{reps[0]}__{m}__lo" not in z.files: continue
+                        for r in reps:
+                            rm = z[f"r{r}__diag__{key}"]; b = np.digitize(rm, np.quantile(rm, [0.2, 0.4, 0.6, 0.8]))
+                            cv = (y >= z[f"r{r}__{m}__lo"]) & (y <= z[f"r{r}__{m}__hi"])
+                            curves.setdefault(m, []).append([cv[b == k].mean() for k in range(5)])
+                for m, c in curves.items():
+                    c = np.mean(c, 0)
+                    N[f"{pre}_{sc}_{ds}_{m}_q1"] = f3(c[0]); N[f"{pre}_{sc}_{ds}_{m}_q5"] = f3(c[4]); N[f"{pre}_{sc}_{ds}_{m}_min"] = f3(c.min())
+    for pre in ("Q", "QC"):
+        for sc in ("rand", "group"):
+            for m in ("GAUSS", "SCP", "CVplus", "CQR", "RACP"):
+                v = [float(N[k]) for k in (f"{pre}_{sc}_{d}_{m}_min" for d in ("SOY", "RICE", "WHEAT", "MAIZEH")) if k in N]
+                if v: N[f"{pre}_{sc}_{m}_realmin"] = f3(min(v))
     tp = os.path.join(RES, "efficiency", "timing.csv")
     if os.path.exists(tp):
         t = pd.read_csv(tp)
