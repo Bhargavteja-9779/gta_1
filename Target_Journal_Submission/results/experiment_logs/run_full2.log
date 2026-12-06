@@ -1178,3 +1178,8 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [SOY__yield__GBLUP__group__markers500] rep 7 done 679s r=0.520
 [SOY__yield__GBLUP__group__markers1000] rep 5 done 694s r=0.592
 [SOY__yield__GBLUP__group__trainfrac0.5] rep 8 done 771s r=0.488
+[SOY__yield__GBLUP__group__markers500] rep 8 done 769s r=0.489
+[SOY__yield__GBLUP__group__Kinner3] rep 4 done 825s r=0.599
+[SOY__yield__GBLUP__group__markers1000] rep 6 done 831s r=0.585
+[SOY__yield__GBLUP__group__trainfrac0.5] rep 9 done 894s r=0.467
+== SOY__yield__GBLUP__group__trainfrac0.5: done 894s
