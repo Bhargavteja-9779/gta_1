@@ -7,3 +7,13 @@ SOY R8 rand {'fdr': {'GROUP': 0.195, 'GROUP_PEV': 0.211, 'RAND': 0.197}, 'power'
 SOY protein group {'fdr': {'GROUP': 0.249, 'GROUP_PEV': 0.22, 'RAND': 0.277}, 'power': {'GROUP': 0.124, 'GROUP_PEV': 0.124, 'RAND': 0.134}}
 SOY protein rand {'fdr': {'GROUP': 0.186, 'GROUP_PEV': 0.176, 'RAND': 0.184}, 'power': {'GROUP': 0.177, 'GROUP_PEV': 0.191, 'RAND': 0.253}}
 SOY oil group {'fdr': {'GROUP': 0.259, 'GROUP_PEV': 0.225, 'RAND': 0.301}, 'power': {'GROUP': 0.058, 'GROUP_PEV': 0.057, 'RAND': 0.107}}
+SOY oil rand {'fdr': {'GROUP': 0.166, 'GROUP_PEV': 0.165, 'RAND': 0.202}, 'power': {'GROUP': 0.155, 'GROUP_PEV': 0.175, 'RAND': 0.3}}
+RICE Flowering_time_at_Arkansas group {'fdr': {'GROUP': 0.179, 'GROUP_PEV': 0.176, 'RAND': 0.305}, 'power': {'GROUP': 0.222, 'GROUP_PEV': 0.237, 'RAND': 0.392}}
+RICE Flowering_time_at_Arkansas rand {'fdr': {'GROUP': 0.322, 'GROUP_PEV': 0.264, 'RAND': 0.236}, 'power': {'GROUP': 0.256, 'GROUP_PEV': 0.232, 'RAND': 0.164}}
+RICE Plant_height group {'fdr': {'GROUP': 0.264, 'GROUP_PEV': 0.248, 'RAND': 0.206}, 'power': {'GROUP': 0.433, 'GROUP_PEV': 0.433, 'RAND': 0.29}}
+RICE Plant_height rand {'fdr': {'GROUP': 0.303, 'GROUP_PEV': 0.281, 'RAND': 0.183}, 'power': {'GROUP': 0.432, 'GROUP_PEV': 0.426, 'RAND': 0.288}}
+RICE Seed_length group {'fdr': {'GROUP': 0.273, 'GROUP_PEV': 0.275, 'RAND': 0.082}, 'power': {'GROUP': 0.316, 'GROUP_PEV': 0.425, 'RAND': 0.197}}
+RICE Seed_length rand {'fdr': {'GROUP': 0.309, 'GROUP_PEV': 0.299, 'RAND': 0.172}, 'power': {'GROUP': 0.472, 'GROUP_PEV': 0.454, 'RAND': 0.341}}
+RICE Panicle_length group {'fdr': {'GROUP': 0.334, 'GROUP_PEV': 0.376, 'RAND': 0.372}, 'power': {'GROUP': 0.435, 'GROUP_PEV': 0.439, 'RAND': 0.513}}
+RICE Panicle_length rand {'fdr': {'GROUP': 0.273, 'GROUP_PEV': 0.28, 'RAND': 0.163}, 'power': {'GROUP': 0.252, 'GROUP_PEV': 0.254, 'RAND': 0.154}}
+RICE Amylose_content group {'fdr': {'GROUP': 0.26, 'GROUP_PEV': 0.259, 'RAND': 0.214}, 'power': {'GROUP': 0.556, 'GROUP_PEV': 0.557, 'RAND': 0.594}}

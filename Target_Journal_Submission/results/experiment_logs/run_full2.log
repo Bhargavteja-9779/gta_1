@@ -1208,3 +1208,9 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [MAIZEH__grain_yield__GBLUP__group__trainfrac0.5] rep 5 done 684s r=0.776
 [MAIZEH__grain_yield__GBLUP__group__markers500] rep 7 done 267s r=0.795
 [MAIZEH__grain_yield__GBLUP__group__markers500] rep 8 done 298s r=0.793
+[MAIZEH__grain_yield__GBLUP__group__markers500] rep 9 done 328s r=0.783
+== MAIZEH__grain_yield__GBLUP__group__markers500: done 328s
+[MAIZEH__grain_yield__GBLUP__group__trainfrac0.5] rep 6 done 806s r=0.779
+[MAIZEH__grain_yield__GBLUP__group__markers1000] rep 0 done 78s r=0.798
+[MAIZEH__grain_yield__GBLUP__group__markers1000] rep 1 done 179s r=0.780
+[SOY__yield__GBLUP__group__Kinner3] rep 8 done 1848s r=0.587

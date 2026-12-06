@@ -1,6 +1,6 @@
 # Relatedness-aware conformal prediction for genomic selection — reproducibility package
 
-Code for: *"Relatedness-aware conformal prediction intervals for genomic selection under family, population and parental shift"* (submitted to Frontiers in Plant Science).
+Code for: *"Prediction intervals for genomic selection fail on new families and genetic groups: diagnosis and group-aware conformal calibration on five crop datasets"* (submitted to Frontiers in Plant Science).
 
 ## 1. Install
 ```bash
@@ -16,7 +16,7 @@ python experiments/decision_analysis.py   # E9 decision analysis (conformal p-va
 python experiments/timing.py              # E6 computational cost
 python run_all.py --mode analyse    # statistics, tables and figures from existing results
 ```
-`--mode full` first downloads all public data (`src/data/download.py`, SHA-256 checked) and prepares them (`src/data/prepare.py`). It then runs 175 configurations with 4 worker processes. Finished configurations and finished repeats are skipped, so an interrupted run can simply be restarted.
+`--mode full` first downloads all public data (`src/data/download.py`, SHA-256 checked) and prepares them (`src/data/prepare.py`). It then runs 169 configurations with 4 worker processes. Finished configurations and finished repeats are skipped, so an interrupted run can simply be restarted.
 
 ## 3. Layout
 | Path | Content |
@@ -37,7 +37,7 @@ python run_all.py --mode analyse    # statistics, tables and figures from existi
 - `../results/points/<cfg>.npz`: per-candidate intervals (α = 0.10)
 - `../results/raw_results.csv`, `config_means.csv`, `metrics.json`, `statistics.json`
 - `../tables/*.csv|md`, `../figures/*.png|pdf`
-- `../manuscript/build_manuscript.py`: fills every number in the manuscript from these files (`numbers.json`)
+- `../manuscript/build_manuscript.py`: fills every number in the manuscript from these files (`numbers.json`); `build_docx.py` (Word, submission file), `build_pdf.py` (PDF via headless Chromium)
 
 ## 5. Using RACP on your own data
 ```python
