@@ -278,3 +278,192 @@ ok RiceDiversity_44K_Phenotypes_34traits_PLINK.txt 88120f7eb174
 [SOY__R8__MLP__group] rep 3 done 1030s r=0.249
 [SOY__R8__LGBM__group] rep 3 done 1233s r=0.383
 [SOY__R8__MLP__rand] rep 3 done 1023s r=0.543
+[SOY__R8__LGBM__rand] rep 3 done 1243s r=0.715
+[SOY__R8__MLP__group] rep 4 done 1293s r=0.217
+== SOY__R8__MLP__group: done 1293s
+[SOY__R8__LGBM__group] rep 4 done 1537s r=0.378
+== SOY__R8__LGBM__group: done 1537s
+[SOY__R8__MLP__rand] rep 4 done 1285s r=0.609
+== SOY__R8__MLP__rand: done 1285s
+[SOY__R8__LGBM__rand] rep 4 done 1544s r=0.718
+== SOY__R8__LGBM__rand: done 1544s
+[SOY__protein__LGBM__group] rep 0 done 302s r=0.475
+[SOY__protein__MLP__group] rep 0 done 249s r=0.448
+[SOY__protein__LGBM__rand] rep 0 done 308s r=0.691
+[SOY__protein__MLP__rand] rep 0 done 261s r=0.646
+[SOY__protein__MLP__group] rep 1 done 487s r=0.417
+[SOY__protein__LGBM__group] rep 1 done 598s r=0.460
+[SOY__protein__LGBM__rand] rep 1 done 613s r=0.697
+[SOY__protein__MLP__rand] rep 1 done 526s r=0.656
+[SOY__protein__MLP__group] rep 2 done 737s r=0.439
+[SOY__protein__LGBM__group] rep 2 done 904s r=0.471
+[SOY__protein__MLP__rand] rep 2 done 772s r=0.656
+[SOY__protein__LGBM__rand] rep 2 done 927s r=0.702
+[SOY__protein__MLP__group] rep 3 done 995s r=0.441
+[SOY__protein__MLP__rand] rep 3 done 1018s r=0.647
+[SOY__protein__LGBM__group] rep 3 done 1208s r=0.504
+[SOY__protein__LGBM__rand] rep 3 done 1230s r=0.701
+[SOY__protein__MLP__group] rep 4 done 1261s r=0.425
+== SOY__protein__MLP__group: done 1262s
+[SOY__protein__MLP__rand] rep 4 done 1279s r=0.662
+== SOY__protein__MLP__rand: done 1279s
+[SOY__protein__LGBM__group] rep 4 done 1511s r=0.485
+== SOY__protein__LGBM__group: done 1511s
+[SOY__protein__LGBM__rand] rep 4 done 1533s r=0.702
+== SOY__protein__LGBM__rand: done 1533s
+[SOY__oil__LGBM__group] rep 0 done 306s r=0.469
+[SOY__oil__MLP__group] rep 0 done 253s r=0.452
+[SOY__oil__LGBM__rand] rep 0 done 304s r=0.718
+[SOY__oil__MLP__rand] rep 0 done 254s r=0.647
+[SOY__oil__LGBM__group] rep 1 done 618s r=0.466
+[SOY__oil__MLP__group] rep 1 done 507s r=0.402
+[SOY__oil__LGBM__rand] rep 1 done 619s r=0.710
+[SOY__oil__MLP__rand] rep 1 done 501s r=0.650
+[SOY__oil__MLP__group] rep 2 done 757s r=0.374
+[SOY__oil__LGBM__group] rep 2 done 926s r=0.454
+[SOY__oil__LGBM__rand] rep 2 done 920s r=0.717
+[SOY__oil__MLP__rand] rep 2 done 769s r=0.657
+[SOY__oil__MLP__group] rep 3 done 1005s r=0.434
+[SOY__oil__LGBM__group] rep 3 done 1230s r=0.481
+[SOY__oil__MLP__rand] rep 3 done 1022s r=0.656
+[SOY__oil__LGBM__rand] rep 3 done 1227s r=0.714
+[SOY__oil__MLP__group] rep 4 done 1256s r=0.388
+== SOY__oil__MLP__group: done 1256s
+[SOY__oil__MLP__rand] rep 4 done 1270s r=0.646
+== SOY__oil__MLP__rand: done 1270s
+[SOY__oil__LGBM__group] rep 4 done 1536s r=0.448
+== SOY__oil__LGBM__group: done 1536s
+[MAIZEH__grain_yield__GBLUP__group] rep 0 done 175s r=0.813
+[SOY__oil__LGBM__rand] rep 4 done 1535s r=0.720
+== SOY__oil__LGBM__rand: done 1536s
+[MAIZEH__grain_yield__GBLUP__rand] rep 0 done 167s r=0.867
+[MAIZEH__grain_yield__RKHS__group] rep 0 done 179s r=0.815
+[MAIZEH__grain_yield__GBLUP__group] rep 1 done 340s r=0.798
+[MAIZEH__grain_yield__RKHS__rand] rep 0 done 184s r=0.873
+[MAIZEH__grain_yield__GBLUP__rand] rep 1 done 343s r=0.865
+[MAIZEH__grain_yield__RKHS__group] rep 1 done 365s r=0.817
+[MAIZEH__grain_yield__GBLUP__group] rep 2 done 518s r=0.807
+[MAIZEH__grain_yield__RKHS__rand] rep 1 done 370s r=0.873
+[MAIZEH__grain_yield__GBLUP__rand] rep 2 done 515s r=0.865
+[MAIZEH__grain_yield__RKHS__group] rep 2 done 554s r=0.819
+[MAIZEH__grain_yield__GBLUP__group] rep 3 done 689s r=0.795
+[MAIZEH__grain_yield__RKHS__rand] rep 2 done 554s r=0.871
+[MAIZEH__grain_yield__GBLUP__rand] rep 3 done 686s r=0.868
+[MAIZEH__grain_yield__GBLUP__group] rep 4 done 860s r=0.804
+[MAIZEH__grain_yield__RKHS__group] rep 3 done 736s r=0.800
+[MAIZEH__grain_yield__RKHS__rand] rep 3 done 746s r=0.877
+[MAIZEH__grain_yield__GBLUP__rand] rep 4 done 868s r=0.867
+[MAIZEH__grain_yield__GBLUP__group] rep 5 done 1042s r=0.798
+[MAIZEH__grain_yield__RKHS__group] rep 4 done 933s r=0.818
+[MAIZEH__grain_yield__RKHS__rand] rep 4 done 939s r=0.878
+[MAIZEH__grain_yield__GBLUP__rand] rep 5 done 1050s r=0.867
+[MAIZEH__grain_yield__GBLUP__group] rep 6 done 1219s r=0.809
+[MAIZEH__grain_yield__RKHS__group] rep 5 done 1124s r=0.805
+[MAIZEH__grain_yield__GBLUP__rand] rep 6 done 1231s r=0.868
+[MAIZEH__grain_yield__RKHS__rand] rep 5 done 1129s r=0.873
+[MAIZEH__grain_yield__GBLUP__group] rep 7 done 1400s r=0.805
+[MAIZEH__grain_yield__RKHS__group] rep 6 done 1322s r=0.814
+[MAIZEH__grain_yield__GBLUP__rand] rep 7 done 1425s r=0.869
+[MAIZEH__grain_yield__RKHS__rand] rep 6 done 1333s r=0.879
+[MAIZEH__grain_yield__GBLUP__group] rep 8 done 1586s r=0.797
+[MAIZEH__grain_yield__RKHS__group] rep 7 done 1522s r=0.811
+[MAIZEH__grain_yield__GBLUP__rand] rep 8 done 1598s r=0.870
+[MAIZEH__grain_yield__RKHS__rand] rep 7 done 1522s r=0.877
+[MAIZEH__grain_yield__GBLUP__group] rep 9 done 1761s r=0.801
+== MAIZEH__grain_yield__GBLUP__group: done 1761s
+[MAIZEH__grain_yield__RKHS__group] rep 8 done 1711s r=0.805
+[MAIZEH__grain_yield__GBLUP__rand] rep 9 done 1785s r=0.869
+== MAIZEH__grain_yield__GBLUP__rand: done 1786s
+[MAIZEH__grain_moisture__GBLUP__group] rep 0 done 184s r=0.795
+[MAIZEH__grain_yield__RKHS__rand] rep 8 done 1720s r=0.877
+[MAIZEH__grain_yield__RKHS__group] rep 9 done 1909s r=0.811
+== MAIZEH__grain_yield__RKHS__group: done 1910s
+[MAIZEH__grain_moisture__GBLUP__rand] rep 0 done 180s r=0.924
+[MAIZEH__grain_moisture__GBLUP__group] rep 1 done 359s r=0.805
+[MAIZEH__grain_yield__RKHS__rand] rep 9 done 1904s r=0.879
+== MAIZEH__grain_yield__RKHS__rand: done 1905s
+[MAIZEH__grain_moisture__RKHS__group] rep 0 done 192s r=0.816
+[MAIZEH__grain_moisture__GBLUP__rand] rep 1 done 356s r=0.924
+[MAIZEH__grain_moisture__GBLUP__group] rep 2 done 538s r=0.807
+[MAIZEH__grain_moisture__RKHS__rand] rep 0 done 193s r=0.933
+[MAIZEH__grain_moisture__RKHS__group] rep 1 done 385s r=0.815
+[MAIZEH__grain_moisture__GBLUP__rand] rep 2 done 532s r=0.923
+[MAIZEH__grain_moisture__GBLUP__group] rep 3 done 716s r=0.810
+[MAIZEH__grain_moisture__RKHS__rand] rep 1 done 379s r=0.934
+[MAIZEH__grain_moisture__RKHS__group] rep 2 done 575s r=0.823
+[MAIZEH__grain_moisture__GBLUP__rand] rep 3 done 712s r=0.924
+[MAIZEH__grain_moisture__GBLUP__group] rep 4 done 896s r=0.811
+[MAIZEH__grain_moisture__RKHS__rand] rep 2 done 576s r=0.933
+[MAIZEH__grain_moisture__GBLUP__rand] rep 4 done 888s r=0.924
+[MAIZEH__grain_moisture__RKHS__group] rep 3 done 767s r=0.831
+[MAIZEH__grain_moisture__GBLUP__group] rep 5 done 1076s r=0.789
+[MAIZEH__grain_moisture__RKHS__rand] rep 3 done 766s r=0.935
+[MAIZEH__grain_moisture__GBLUP__rand] rep 5 done 1063s r=0.922
+[MAIZEH__grain_moisture__RKHS__group] rep 4 done 957s r=0.828
+[MAIZEH__grain_moisture__GBLUP__group] rep 6 done 1250s r=0.781
+[MAIZEH__grain_moisture__RKHS__rand] rep 4 done 950s r=0.934
+[MAIZEH__grain_moisture__GBLUP__rand] rep 6 done 1234s r=0.923
+[MAIZEH__grain_moisture__RKHS__group] rep 5 done 1145s r=0.813
+[MAIZEH__grain_moisture__GBLUP__group] rep 7 done 1423s r=0.785
+[MAIZEH__grain_moisture__RKHS__rand] rep 5 done 1133s r=0.931
+[MAIZEH__grain_moisture__GBLUP__rand] rep 7 done 1405s r=0.925
+[MAIZEH__grain_moisture__GBLUP__group] rep 8 done 1591s r=0.799
+[MAIZEH__grain_moisture__RKHS__group] rep 6 done 1324s r=0.805
+[MAIZEH__grain_moisture__RKHS__rand] rep 6 done 1315s r=0.932
+[MAIZEH__grain_moisture__GBLUP__rand] rep 8 done 1578s r=0.924
+[MAIZEH__grain_moisture__GBLUP__group] rep 9 done 1761s r=0.817
+== MAIZEH__grain_moisture__GBLUP__group: done 1761s
+[MAIZEH__grain_moisture__RKHS__group] rep 7 done 1507s r=0.805
+[SIM__testcross_yield__GBLUP__group] rep 0 done 38s r=0.472
+[SIM__testcross_yield__GBLUP__group] rep 1 done 74s r=0.485
+[SIM__testcross_yield__GBLUP__group] rep 2 done 109s r=0.484
+[MAIZEH__grain_moisture__RKHS__rand] rep 7 done 1504s r=0.935
+[MAIZEH__grain_moisture__GBLUP__rand] rep 9 done 1754s r=0.922
+== MAIZEH__grain_moisture__GBLUP__rand: done 1754s
+[SIM__testcross_yield__GBLUP__group] rep 3 done 144s r=0.494
+[SIM__testcross_yield__GBLUP__rand] rep 0 done 35s r=0.529
+[SIM__testcross_yield__GBLUP__group] rep 4 done 180s r=0.482
+[MAIZEH__grain_moisture__RKHS__group] rep 8 done 1692s r=0.817
+[SIM__testcross_yield__GBLUP__rand] rep 1 done 70s r=0.515
+[SIM__testcross_yield__GBLUP__group] rep 5 done 217s r=0.494
+[SIM__testcross_yield__GBLUP__rand] rep 2 done 107s r=0.537
+[SIM__testcross_yield__GBLUP__group] rep 6 done 253s r=0.488
+[SIM__testcross_yield__GBLUP__rand] rep 3 done 143s r=0.516
+[SIM__testcross_yield__GBLUP__group] rep 7 done 288s r=0.458
+[MAIZEH__grain_moisture__RKHS__rand] rep 8 done 1685s r=0.937
+[SIM__testcross_yield__GBLUP__rand] rep 4 done 179s r=0.509
+[SIM__testcross_yield__GBLUP__group] rep 8 done 324s r=0.501
+[SIM__testcross_yield__GBLUP__rand] rep 5 done 216s r=0.526
+[SIM__testcross_yield__GBLUP__group] rep 9 done 361s r=0.487
+== SIM__testcross_yield__GBLUP__group: done 361s
+[SIM__testcross_yield__RKHS__group] rep 0 done 21s r=0.460
+[SIM__testcross_yield__GBLUP__rand] rep 6 done 252s r=0.518
+[MAIZEH__grain_moisture__RKHS__group] rep 9 done 1879s r=0.827
+== MAIZEH__grain_moisture__RKHS__group: done 1880s
+[SIM__testcross_yield__RKHS__group] rep 1 done 46s r=0.468
+[SIM__testcross_yield__RKHS__rand] rep 0 done 21s r=0.501
+[SIM__testcross_yield__GBLUP__rand] rep 7 done 290s r=0.521
+[SIM__testcross_yield__RKHS__group] rep 2 done 68s r=0.457
+[SIM__testcross_yield__RKHS__rand] rep 1 done 44s r=0.493
+[SIM__testcross_yield__RKHS__group] rep 3 done 89s r=0.476
+[SIM__testcross_yield__RKHS__rand] rep 2 done 65s r=0.511
+[SIM__testcross_yield__GBLUP__rand] rep 8 done 328s r=0.518
+[SIM__testcross_yield__RKHS__group] rep 4 done 110s r=0.462
+[SIM__testcross_yield__RKHS__rand] rep 3 done 87s r=0.497
+[MAIZEH__grain_moisture__RKHS__rand] rep 9 done 1870s r=0.936
+== MAIZEH__grain_moisture__RKHS__rand: done 1871s
+[SIM__testcross_yield__RKHS__group] rep 5 done 135s r=0.480
+[SIM__testcross_yield__GBLUP__rand] rep 9 done 363s r=0.521
+== SIM__testcross_yield__GBLUP__rand: done 363s
+[SIM__testcross_yield__RKHS__rand] rep 4 done 114s r=0.496
+[SIM__testcross_yield__RKHS__group] rep 6 done 158s r=0.477
+[SIM__testcross_yield__RKHS__rand] rep 5 done 135s r=0.505
+[SIM__testcross_yield__RKHS__group] rep 7 done 179s r=0.445
+[SIM__testcross_yield__RKHS__rand] rep 6 done 155s r=0.500
+[SIM__testcross_yield__RKHS__group] rep 8 done 201s r=0.487
+[SIM__testcross_yield__RKHS__rand] rep 7 done 175s r=0.502
+[SIM__testcross_yield__RKHS__group] rep 9 done 223s r=0.472
+== SIM__testcross_yield__RKHS__group: done 223s
+[SIM__testcross_yield__RKHS__rand] rep 8 done 195s r=0.493
+[SIM__testcross_yield__RKHS__rand] rep 9 done 215s r=0.499
+== SIM__testcross_yield__RKHS__rand: done 215s
