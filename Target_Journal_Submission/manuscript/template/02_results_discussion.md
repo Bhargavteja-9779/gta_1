@@ -66,34 +66,34 @@ For practice, our results lead to three recommendations. First, evaluate interva
 
 Prediction intervals for genomic selection that are calibrated by random cross-validation, whether model based or conformal, under-cover when candidates come from new families, genetic clusters or parents. On five datasets, 17 traits and four predictors, calibration with group-disjoint folds restored coverage close to the nominal level at the cost of wider intervals, and gave the best interval score among the methods compared. Normalising scores by the genomic prediction-error variance was a secondary refinement. The method is conservative when candidates are exchangeable with the training data and does not resolve systematic shifts in group means. We recommend that interval methods for genomic selection be evaluated, and calibrated, at the level at which candidates are new.
 
-# Data Availability Statement
+# Data Availability Statement {.unnumbered}
 
 All datasets analysed in this study are publicly available. SoyNAM: CRAN package SoyNAM v1.6.2. Rice diversity panel: http://www.ricediversity.org/data/ (44K SNP genotypes and phenotypes of Zhao et al., 2011). CIMMYT wheat: CRAN package BGLR v1.1.4. Maize hybrids: CRAN package sommer v4.3.7 (data of Technow et al., 2014). Simulated maize: CRAN package synbreedData v1.5. Checksums of all downloaded files, the full analysis code, the raw per-repeat results and the scripts that generate every table, figure and number in this article are provided in the accompanying code repository [repository URL and archive DOI to be inserted on acceptance].
 
-# Ethics Statement
+# Ethics Statement {.unnumbered}
 
 This study used only publicly available plant genotype and phenotype data and did not involve humans or animals.
 
-# Author Contributions
+# Author Contributions {.unnumbered}
 
 [To be completed by the authors according to the CRediT taxonomy.]
 
-# Funding
+# Funding {.unnumbered}
 
 [To be completed by the authors.]
 
-# Conflict of Interest
+# Conflict of Interest {.unnumbered}
 
 The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
 
-# Generative AI Statement
+# Generative AI Statement {.unnumbered}
 
 The author(s) declare that generative AI was used in the creation of this manuscript. A generative AI assistant (Claude, Anthropic) was used to write analysis code, run the experiments, draft and edit the text, and check references. All results were computed by the code provided in the repository, every reference was checked against bibliographic databases, and the author(s) reviewed and take full responsibility for the content.
 
-# Acknowledgments
+# Acknowledgments {.unnumbered}
 
 We thank the groups who made the SoyNAM, rice diversity, CIMMYT wheat, maize hybrid and simulated maize datasets publicly available.
 
-# Supplementary Material
+# Supplementary Material {.unnumbered}
 
 Supplementary Tables S1–S3, Supplementary Figures S1–S2, the pre-registered research design and the list of deviations are provided as Supplementary Material.

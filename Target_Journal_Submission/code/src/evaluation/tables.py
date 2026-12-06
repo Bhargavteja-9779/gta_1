@@ -54,6 +54,36 @@ def t_main(cm):
     write(pd.DataFrame(rows), "Table2_main_results")
 
 
+def t_main_summary(cm):
+    """Compact main-text table: pooled over all datasets, traits and predictors."""
+    sub = cm[(cm.tag == "") & cm.dataset.isin(MAIN_DS) & (cm.alpha == 0.1) & cm.method.isin(BASE)]
+    rows = []
+    for sc in ("rand", "group"):
+        for m in BASE:
+            s = sub[(sub.scenario == sc) & (sub.method == m)]
+            if s.empty: continue
+            rows.append({"Scenario": {"rand": "Random CV", "group": "New groups"}[sc], "Method": MLAB[m], "Configs": len(s),
+                         "Coverage, median (min–max)": f"{s.coverage_mean.median():.3f} ({s.coverage_mean.min():.3f}–{s.coverage_mean.max():.3f})",
+                         "Configs < 0.88 (%)": round(100 * float((s.coverage_mean < 0.88).mean())),
+                         "Coverage, least-related 20%": s.cov_lowrel_mean.median(), "Groups under-covered (share)": s.frac_groups_under_mean.median(),
+                         "Width (SD units)": s.width_mean.median(), "Interval score": s.interval_score_mean.median()})
+    write(pd.DataFrame(rows), "Table2_summary")
+
+
+def t_tests_main(st):
+    rows = []
+    for metric, lab in (("cov_gap_mean", "|coverage − 0.90|"), ("interval_score_mean", "Interval score"), ("width_mean", "Width")):
+        for r in st.get("group", {}).get(metric, []):
+            comp = r["comparison"].split(" vs ")[1]
+            if comp not in BASE: continue
+            rows.append({"Metric": lab, "RACP vs": MLAB[comp], "n": r["n"],
+                         "Median difference [95% CI]": f"{r['median_diff']:.3f} [{r['ci95_median_diff'][0]:.3f}, {r['ci95_median_diff'][1]:.3f}]",
+                         "RACP better (%)": round(100 * r["frac_racp_better"]) if r.get("frac_racp_better") is not None else "",
+                         "Rank-biserial r": round(r["rank_biserial"], 2),
+                         "Holm p": ("< 0.001" if r["p_holm"] < 0.001 else f"{r['p_holm']:.3f}")})
+    write(pd.DataFrame(rows), "Table3_tests_main")
+
+
 def t_predictors(cm):
     sub = cm[(cm.tag == "") & cm.dataset.isin(MAIN_DS) & (cm.alpha == 0.1) & cm.method.isin(["GAUSS", "CVplus", "SCP", "RACP"])]
     g = sub.groupby(["scenario", "predictor", "method"]).agg(configs=("coverage_mean", "size"), coverage=("coverage_mean", "median"),
@@ -135,6 +165,13 @@ def t_decision_eff():
         g["dataset"] = g.dataset.map(DSL); g["scenario"] = g.scenario.map({"rand": "Random CV", "group": "New groups"})
         g.columns = ["Scenario", "Dataset", "Calibration", "Realised FDR", "Power", "Selected per batch", "Share of empty selections"]
         write(g, "Table7_decision_analysis")
+        h = d.groupby(["scenario", "method"])[["fdr", "power", "n_selected"]].mean().reset_index()
+        nd = d.groupby(["scenario", "method"]).apply(lambda x: x[["dataset", "trait"]].drop_duplicates().shape[0], include_groups=False).values
+        h.insert(2, "Configs", nd)
+        h["scenario"] = h.scenario.map({"rand": "Random CV", "group": "New groups"})
+        h["method"] = h.method.map({"RAND": "Random lines", "GROUP": "Held-out groups", "GROUP_PEV": "Held-out groups, PEV-normalised"})
+        h.columns = ["Scenario", "Calibration set", "Configs", "Realised FDR (target 0.20)", "Power", "Selected per fold"]
+        write(h, "Table5_decision_summary")
     tim = os.path.join(RES, "efficiency", "timing.csv")
     if os.path.exists(tim):
         t = pd.read_csv(tim)
@@ -153,7 +190,7 @@ def main():
     cm = pd.read_csv(p); cm["tag"] = cm["tag"].fillna("")
     cm["lowrel_gap_mean"] = (cm["cov_lowrel_mean"] - (1 - cm["alpha"])).abs()
     st = json.load(open(os.path.join(RES, "statistics.json")))
-    t_main(cm); t_predictors(cm); t_tests(st); t_ablation(cm); t_robust(cm); t_decision_eff()
+    t_main(cm); t_main_summary(cm); t_tests_main(st); t_predictors(cm); t_tests(st); t_ablation(cm); t_robust(cm); t_decision_eff()
 
 
 if __name__ == "__main__":

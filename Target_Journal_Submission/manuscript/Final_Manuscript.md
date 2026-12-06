@@ -1,3 +1,27 @@
+---
+title: "Prediction intervals for genomic selection fail on new families and genetic groups: diagnosis and group-aware conformal calibration on five crop datasets"
+---
+
+**Running title:** Conformal intervals under relatedness shift
+
+**Authors:** [Author name(s)]^1^\*
+
+^1^ [Department, Institution, City, Country]
+
+\*Correspondence: [Corresponding author name], [e-mail address]
+
+**Article type:** Original Research
+
+**Section:** Plant Bioinformatics
+
+**Keywords:** genomic selection, prediction intervals, conformal prediction, uncertainty quantification, genomic relationship, GBLUP, prediction error variance, distribution shift
+
+# Abstract {.unnumbered}
+
+Genomic selection decisions are made one candidate at a time, yet methods are compared almost exclusively by point accuracy. Prediction intervals with a stated coverage would let breeders judge each candidate's uncertainty, but conformal prediction and mixed-model intervals assume that candidates resemble the calibration data. In breeding, candidates usually come from families, clusters or parents absent from training. We evaluated whether interval coverage survives this relatedness shift on four public crop datasets (soybean NAM families, rice and wheat diversity panels, maize Dent × Flint hybrids) and one simulated maize programme with known breeding values. The design covered 17 traits, four point predictors (GBLUP, RKHS, LightGBM, MLP) and twelve interval methods, compared under random and new-group cross-validation with repeated, pre-specified partitions. Under random cross-validation, all standard methods were close to the nominal 90% (median coverage 0.901–0.904 for split conformal and GBLUP-Gaussian intervals). When candidates came from new groups, median coverage fell to 0.819 for split conformal prediction, 0.835 for CV+, 0.876 for GBLUP-Gaussian intervals and 0.875 for conformalised quantile regression, with minima of 0.547 in single configurations. Coverage deficits were concentrated in whole held-out groups rather than tracking each candidate's genomic relationship to training lines. We propose relatedness-aware conformal prediction (RACP), which calibrates CV+ with group-disjoint folds, normalises scores by the GBLUP prediction-error variance and weights groups equally. Under new-group shift, RACP gave a median coverage of 0.915, reduced the absolute coverage error relative to split conformal, CV+ and locally weighted conformal prediction (Holm-adjusted p < 0.001 or smaller) and had the lowest median interval score of all methods. The price was intervals 0.333 phenotypic standard deviations wider than GBLUP-Gaussian intervals. Ablations showed that the group-disjoint folds account for nearly all of the gain; PEV normalisation added a small improvement in interval score and group weights mattered little. Under random cross-validation, RACP was conservative (median coverage 0.949). Coverage remained below nominal for a rice trait whose error spread differed strongly among clusters, and group-based calibration did not control the false discovery rate of conformal selection. Interval methods for genomic selection should therefore be validated, and calibrated, at the level at which candidates are new.
+
+
+
 # Introduction
 
 Genomic selection ranks selection candidates by their predicted genetic merit before they are phenotyped (Meuwissen et al., 2001; Heffner et al., 2009; Crossa et al., 2017). Most methodological work compares point predictors by predictive ability, usually the Pearson correlation between predictions and observed phenotypes in cross-validation (de los Campos et al., 2013; Azodi et al., 2019; Montesinos-López et al., 2021). Breeding decisions, however, are made one candidate at a time and under uncertainty. A breeder deciding whether to advance a line, or how many lines to advance from a cross, gains from a statement of the form "the phenotype of this candidate will fall within [a, b] with probability 0.90", provided the statement is actually true at that rate for the candidates being judged.
@@ -42,7 +66,7 @@ For a candidate with genotype $x$, every method returns an interval $[\ell(x), u
 
 *GBLUP-Gaussian (GAUSS).* Let $K$ be the training relationship matrix, $\delta = \sigma^2_e/\sigma^2_g$ the REML variance ratio, $k_x$ the vector of relationships between $x$ and the training lines and $k_{xx}$ the self-relationship. The PEV of the genetic value of a new candidate (Henderson, 1975) is
 
-$$\mathrm{PEV}(x) = \sigma^2_g\left(k_{xx} - k_x^{\top} P k_x\right),\qquad P = (K+\delta I)^{-1} - \frac{(K+\delta I)^{-1}\mathbf{1}\mathbf{1}^{\top}(K+\delta I)^{-1}}{\mathbf{1}^{\top}(K+\delta I)^{-1}\mathbf{1}}, \tag{1}$$
+$$\mathrm{PEV}(x) = \sigma^2_g(k_{xx} - k_x^{\top} P k_x),\qquad P = (K+\delta I)^{-1} - \frac{(K+\delta I)^{-1}\mathbf{1}\mathbf{1}^{\top}(K+\delta I)^{-1}}{\mathbf{1}^{\top}(K+\delta I)^{-1}\mathbf{1}}, \tag{1}$$
 
 and the predictive standard deviation of the phenotype is
 
@@ -54,7 +78,7 @@ GAUSS uses $\hat f(x) \pm z_{1-\alpha/2}\,\sigma(x)$. It applies to GBLUP only.
 
 *CV+ (CVplus).* With $K=5$ random folds, let $\hat f_{-k}$ be the predictor fitted without fold $k$ and $R_i = |y_i - \hat f_{-k(i)}(x_i)|$ the out-of-fold residual of training line $i$. The CV+ interval (Barber et al., 2021) is
 
-$$\left[\hat q^{-}_{\alpha}\left\{\hat f_{-k(i)}(x) - R_i\right\},\; \hat q^{+}_{1-\alpha}\left\{\hat f_{-k(i)}(x) + R_i\right\}\right], \tag{3}$$
+$$[\hat q^{-}_{\alpha}\{\hat f_{-k(i)}(x) - R_i\},\; \hat q^{+}_{1-\alpha}\{\hat f_{-k(i)}(x) + R_i\}], \tag{3}$$
 
 where $\hat q^{+}_{1-\alpha}$ is the $\lceil(1-\alpha)(n+1)\rceil$-th smallest value and $\hat q^{-}_{\alpha}$ the $\lfloor \alpha(n+1)\rfloor$-th smallest value over the $n$ training lines.
 
@@ -72,7 +96,7 @@ RACP modifies CV+ in three ways, each motivated by the structure of genomic sele
 
 $$R_i = \frac{|y_i - \hat f_{-k(i)}(x_i)|}{\sigma_{-k(i)}(x_i)}, \tag{4}$$
 
-$$C(x) = \left[\hat q^{-}_{\alpha,w}\left\{\hat f_{-k(i)}(x) - R_i\,\sigma_{-k(i)}(x)\right\},\; \hat q^{+}_{1-\alpha,w}\left\{\hat f_{-k(i)}(x) + R_i\,\sigma_{-k(i)}(x)\right\}\right]. \tag{5}$$
+$$C(x) = [\hat q^{-}_{\alpha,w}\{\hat f_{-k(i)}(x) - R_i\,\sigma_{-k(i)}(x)\},\; \hat q^{+}_{1-\alpha,w}\{\hat f_{-k(i)}(x) + R_i\,\sigma_{-k(i)}(x)\}]. \tag{5}$$
 
 The normalisation transfers relatedness information from mixed-model theory to any point predictor: intervals widen for candidates distantly related to the training data and narrow for close relatives. $\sigma_{-k}$ is always computed with GBLUP, even when the point predictor is RKHS, LightGBM or an MLP.
 
@@ -103,7 +127,108 @@ For the primary trait of each dataset (GBLUP, S-GROUP), we repeated the analysis
 All analyses were implemented in Python 3.13 (NumPy, SciPy, scikit-learn, LightGBM, statsmodels). The GBLUP predictions and PEVs were verified against brute-force mixed-model equations in unit tests. A single command (`python run_all.py --mode full`) downloads the data, verifies checksums, runs all experiments and regenerates every table, figure and number reported here. The research design, hypotheses and seeds were recorded before the experiments, and all deviations are documented (Supplementary Material).
 
 
-# References
+# Results
+
+## Relatedness shift between scenarios
+
+Group-wise cross-validation produced the intended shift in relatedness. In every dataset the maximum genomic relationship of candidates to the training set was lower under S-GROUP than under S-RAND (Figure 2). The shift was largest in the soybean families and the rice and wheat clusters, and smallest in the simulated families. Point accuracy fell accordingly: the median Pearson correlation across configurations dropped from 0.67 under S-RAND to 0.41 under S-GROUP (GBLUP 0.71 to 0.48; Supplementary Figure S2).
+
+## Standard intervals lose coverage when candidates come from new groups (RQ1)
+
+Under S-RAND all standard methods were close to nominal (Figure 3; Table 2; Supplementary Table S1). Median coverage across the 68 configurations was 0.904 for GBLUP-Gaussian, 0.901 for split conformal, 0.913 for CV+, 0.902 for CQR and 0.901 for LWCP. No configuration of these methods fell below 0.88.
+
+Under S-GROUP coverage dropped for every standard method. Paired across configurations, coverage fell by a median of -0.081 (95% CI -0.092 to -0.072) for split conformal, -0.078 for CV+, -0.071 for LWCP, -0.043 for GBLUP-Gaussian and -0.029 for CQR (all p = 0.002 or smaller). Median coverage under S-GROUP was 0.819 (split conformal), 0.835 (CV+), 0.829 (LWCP), 0.876 (GBLUP-Gaussian) and 0.875 (CQR). The share of configurations with coverage below 0.88 was 94% for split conformal, 81% for CV+ and 71% for GBLUP-Gaussian. The worst cases were in the rice panel (split conformal minimum 0.547, CV+ minimum 0.573) and in the maize hybrids, where CV+ covered a median of 0.808 of new-Dent hybrids. In the soybean families, all three conformal methods built on the point predictor covered only 0.816–0.834.
+
+The deficit was not uniform across held-out groups. Within a configuration, a median 0.33 of held-out groups had split-conformal coverage more than 0.10 below nominal (0.30 for CV+ and 0.19 for GBLUP-Gaussian; Table 2, last column; Supplementary Figure S1). GBLUP-Gaussian intervals degraded less than the conformal intervals because the PEV grows for distantly related candidates, but they still under-covered in the soybean families (0.821). In the simulated programme, where the families were weakly differentiated, every method stayed near nominal under both scenarios (S-GROUP: 0.886–0.912).
+
+## Coverage depends on the group more than on individual relatedness (RQ2)
+
+Coverage increased only weakly with a candidate's maximum relationship to the training set within a scenario (Figure 4). In cluster-robust logistic regressions for the GBLUP configurations, the median slope of the coverage indicator on standardised relatedness under S-GROUP was 0.06 for split conformal, 0.04 for CV+ and 0.04 for GBLUP-Gaussian. The 95% confidence interval excluded zero in at most 3 of 17 configurations. Under S-GROUP, coverage of the standard methods was depressed across all relatedness quintiles rather than only in the least-related one; in the soybean families, for example, split conformal covered about 0.80–0.82 in every quintile. The pre-specified hypothesis that coverage would decline monotonically with relatedness (RQ2) was therefore only weakly supported. The dominant effect was the shift from S-RAND to S-GROUP: candidates from new groups were all less related to the training set (Figure 2), and residuals calibrated on close relatives were too small for all of them.
+
+## RACP restores coverage under new-group shift (RQ3)
+
+RACP had a median coverage of 0.915 under S-GROUP (range 0.780–0.970; Figure 3; Table 2), with 3% of configurations below 0.88. Coverage in the least-related quintile was 0.915. RACP reduced the absolute coverage error relative to split conformal (median paired difference -0.061, 95% CI -0.072 to -0.049; better in 96% of configurations; Holm p < 0.001), CV+ (-0.047; 78%; p < 0.001) and LWCP (-0.050; p < 0.001) (Table 3). Against GBLUP-Gaussian (-0.014; p = 0.052) and CQR (-0.010; p = 0.053), which were compared on the 17 GBLUP configurations only, the coverage error was smaller in most configurations, but the difference was not significant after Holm correction. The share of held-out groups under-covered by more than 0.10 fell from a median of 0.33 for split conformal to 0.09 for RACP.
+
+Restoring coverage required wider intervals. Under S-GROUP, the median width was 3.30 phenotypic SD for RACP, against 2.51 for split conformal, 2.52 for CV+ and 2.84 for GBLUP-Gaussian. RACP intervals were wider than GBLUP-Gaussian intervals by a median of 0.333 SD (p < 0.001). Because the interval score penalises misses, the extra width was worthwhile: RACP had the lowest median interval score of all methods (4.08, against 4.01 for GBLUP-Gaussian, 4.23 for CV+ and 4.32 for split conformal; Figure 5). The improvement was significant against split conformal, CV+, LWCP and CQR (Holm p ≤ = 0.037) but not against GBLUP-Gaussian (median difference -0.025; p = 0.128).
+
+RACP was not uniformly successful. Its lowest coverage, 0.780 (LightGBM; 0.833 with GBLUP), occurred for rice amylose content. Amylose content had a bimodal distribution, with 12 accessions more than 2.5 SD below the mean, and the within-cluster SD ranged from 0.21 to 1.00 phenotypic SD. Residuals from the other clusters therefore misrepresented the error in some held-out clusters. Every method that relies on the point predictor's residuals failed on this trait under S-GROUP (split conformal 0.631, CV+ 0.591, GBLUP-Gaussian 0.703 with GBLUP). CQR, which models the conditional quantiles directly, covered 0.942. Averaged over the rice traits, RACP with GBLUP under-covered the least-related quintile (Figure 4), and this was the only dataset where that happened.
+
+## Which component matters? Ablations
+
+Removing the group-disjoint folds (A_noGroup) brought coverage under S-GROUP back down to 0.878 (Figure 6; Table 4). Removing PEV normalisation (A_noPEV; coverage 0.915) or the group weights (A_noWeight; 0.915) left coverage essentially unchanged. The group-disjoint folds therefore account for nearly all of the coverage gain. PEV normalisation produced slightly narrower intervals (median width difference RACP − A_noPEV -0.015 SD, p < 0.001) and a slightly better interval score (-0.021, p = 0.046). The group weights affected little because group sizes were balanced in most datasets.
+
+Replacing the PEV by a relationship-based scale (A_relSD) over-covered the least-related quintile (0.959) and under-covered the most-related candidates (gradient -0.078), with a worse interval score than RACP (p < 0.001). A learned residual scale (A_learnSD) gave wider intervals and a worse interval score (p < 0.001). Kinship-localised weighting with group folds (A_local) was the closest competitor. Its median coverage (0.904) was nearer to nominal than RACP's, and its absolute coverage error was slightly smaller (median difference RACP − A_local 0.003, p < 0.001). However, its interval score was worse (p < 0.001). Taken together, the ablations indicate that group-disjoint calibration is the essential ingredient and that the choice of normalisation is a secondary refinement.
+
+## The cost of RACP under exchangeability
+
+When candidates were exchangeable with the training data (S-RAND), RACP was conservative. Its median coverage was 0.949, against 0.913 for CV+, and its intervals were wider (3.05 against 2.53 SD). Its median interval score (3.48) was worse than those of GBLUP-Gaussian (3.05) and CV+ (3.24). Coverage under S-RAND was further from nominal for RACP than for CV+ (median paired difference in absolute error 0.025, p < 0.001). This over-coverage is expected: group-disjoint calibration residuals mimic a harder prediction problem than the one actually faced. Coverage of RACP under S-GROUP was -0.023 lower than under S-RAND (p < 0.001), but it remained above nominal.
+
+## Generalisation across predictors, traits and levels (RQ4)
+
+The pattern held for all four point predictors (Supplementary Table S4). Under S-GROUP, the median RACP coverage per predictor ranged from 0.907 to 0.932, whereas split conformal covered 0.815–0.827 and CV+ 0.823–0.874. With the MLP, the least accurate predictor (median r 0.31 under S-GROUP), RACP intervals were the widest. At $\alpha = 0.05$ (nominal 0.95), median S-GROUP coverage was 0.959 for RACP against 0.898 for split conformal and 0.923 for GBLUP-Gaussian. At $\alpha = 0.20$ (nominal 0.80) it was 0.822, 0.692 and 0.767, respectively (Supplementary Table S2). In the simulated programme, the intervals of all methods covered the true breeding values in more than 98% of cases (0.984 for split conformal and 0.995 for RACP under S-GROUP), as expected for phenotype intervals at a heritability of about 0.2.
+
+## Robustness
+
+{{ROBUSTNESS_PARAGRAPH}}
+
+## Decision analysis and computational cost (RQ5)
+
+{{DECISION_PARAGRAPH}}
+
+{{TIMING_PARAGRAPH}}
+
+# Discussion
+
+Prediction intervals for genomic selection are only as reliable as the match between the candidates and the calibration data. On four real crop datasets, the three conformal methods most likely to be adopted (split conformal, CV+ and locally weighted conformal prediction) covered about 0.82–0.84 instead of 0.90 when candidates came from new families, clusters or parents. In the worst configurations coverage was below 0.6. Mixed-model Gaussian intervals and conformalised quantile regression degraded less but were still below nominal. These failures are invisible in random cross-validation, which is the standard way of evaluating genomic prediction and also the setting in which the recent simulated evaluation of conformal genomic prediction found split conformal calibration to work well (Kumar et al., 2026). Our results agree with that study for exchangeable candidates and in the simulated, weakly structured population. They extend it to real breeding structures, where the shift between training and candidates is larger than between the simulated subpopulations, and they show that the failure arises from the calibration step and is therefore not removed by a better point predictor.
+
+The mechanism suggested by our results is simple. Conformal calibration uses residuals of lines that are related to the lines on which the model was fitted. Under random cross-validation, a line's full-sibs or cluster mates are usually in the training data, so out-of-fold residuals are small. A candidate from a new family has no such relatives, and its error is larger than any calibration residual suggests. We had expected this effect to appear mainly as a gradient along individual relatedness (RQ2). Instead, the shift operated at the group level: within the new-group scenario, coverage depended only weakly on a candidate's maximum relationship to the training set, while the change of scenario itself moved all candidates into a less related regime. Relatedness measured by the maximum relationship is therefore a poor substitute for the deployment structure, and adjusting intervals by relatedness alone (A_relSD) over-covered some candidates and under-covered others. This supports calibrating at the level of the group, which is how hierarchical conformal prediction treats new groups (Dunn et al., 2023).
+
+RACP implements this with ingredients that breeders already have: the group labels that define families, crosses or clusters, and the GBLUP relationship matrix. The ablations show which ingredient matters. Group-disjoint calibration folds were responsible for almost the entire improvement in coverage, PEV normalisation gave a small gain in efficiency, and group-balanced weights mattered little in our datasets, whose groups were mostly of similar size. A simpler method, CV+ with group-disjoint folds, would therefore recover most of the benefit. We retain the PEV normalisation because it adapts interval width to the candidate's relationship to the training set, gives a modestly better interval score and transfers mixed-model information to any point predictor. Kinship-localised weighting with group folds was a competitive alternative with coverage closer to nominal but a worse interval score, and the two approaches could be combined.
+
+RACP has costs and limits that users should weigh. First, it is conservative when candidates are in fact exchangeable with the training data, with coverage around 0.95 at a nominal 0.90. Breeders who predict within families already represented in training should use standard CV+ or GBLUP-Gaussian intervals. When it is unclear whether candidates are new, the conservative choice is safer, because under-coverage was larger and more variable than RACP's over-coverage. Second, group-disjoint calibration is valid only to the extent that held-out groups behave like a random new group. When the error distribution differs strongly between groups, as for rice amylose content, whose spread varied about fivefold among clusters, residuals from other groups cannot represent the error of every group. For such traits, quantile-based methods such as CQR were more robust in our data, and combining group-disjoint calibration with conformalised quantile regression is a natural extension. Third, the guarantee is approximate. Group-disjoint folds fit the fold models on fewer groups than the final model, and our group definitions (k-means clusters, families, Dent parents) are operational choices; the sensitivity analyses suggest that the conclusions are not specific to the number of clusters. Fourth, calibration that is valid for intervals did not carry over to selection with false discovery rate control: conformal selection calibrated on held-out groups did not keep the realised false discovery rate at the target in our decision analysis. Selection procedures under group shift therefore require further methodological work.
+
+Several limitations apply to the study as a whole. Computational constraints required subsampling the soybean NAM population to 60 lines per family and restricting LightGBM and the MLP to 2,000 markers, with a lighter configuration than an exhaustively tuned model. A full-population GBLUP check reproduced the main pattern (Supplementary Table S3). The datasets are public, historical and phenotyped in multi-environment trials whose environmental effects we removed with check cultivars or best linear unbiased estimates. Genotype-by-environment shift, which caused the largest loss of coverage in the simulated study of Kumar et al. (2026), was not studied here and remains an important extension. Finally, we evaluated marginal coverage over candidates and over held-out groups. Coverage conditional on a single new family cannot be guaranteed by any method without additional assumptions (Barber et al., 2021; Gibbs et al., 2025).
+
+For practice, our results lead to three recommendations. First, evaluate interval methods with the same group structure as the intended deployment, not with random cross-validation. Second, when candidates are new families, clusters or parents, calibrate with group-disjoint folds; RACP is one such method, and its PEV normalisation makes intervals responsive to each candidate's relationship to the training set. Third, report coverage per group and interval scores alongside predictive ability. All code and data processing steps are public, so that these checks can be added to existing genomic selection pipelines.
+
+# Conclusions
+
+Prediction intervals for genomic selection that are calibrated by random cross-validation, whether model based or conformal, under-cover when candidates come from new families, genetic clusters or parents. On five datasets, 17 traits and four predictors, calibration with group-disjoint folds restored coverage close to the nominal level at the cost of wider intervals, and gave the best interval score among the methods compared. Normalising scores by the genomic prediction-error variance was a secondary refinement. The method is conservative when candidates are exchangeable with the training data and does not resolve systematic shifts in group means. We recommend that interval methods for genomic selection be evaluated, and calibrated, at the level at which candidates are new.
+
+# Data Availability Statement {.unnumbered}
+
+All datasets analysed in this study are publicly available. SoyNAM: CRAN package SoyNAM v1.6.2. Rice diversity panel: http://www.ricediversity.org/data/ (44K SNP genotypes and phenotypes of Zhao et al., 2011). CIMMYT wheat: CRAN package BGLR v1.1.4. Maize hybrids: CRAN package sommer v4.3.7 (data of Technow et al., 2014). Simulated maize: CRAN package synbreedData v1.5. Checksums of all downloaded files, the full analysis code, the raw per-repeat results and the scripts that generate every table, figure and number in this article are provided in the accompanying code repository [repository URL and archive DOI to be inserted on acceptance].
+
+# Ethics Statement {.unnumbered}
+
+This study used only publicly available plant genotype and phenotype data and did not involve humans or animals.
+
+# Author Contributions {.unnumbered}
+
+[To be completed by the authors according to the CRediT taxonomy.]
+
+# Funding {.unnumbered}
+
+[To be completed by the authors.]
+
+# Conflict of Interest {.unnumbered}
+
+The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+# Generative AI Statement {.unnumbered}
+
+The author(s) declare that generative AI was used in the creation of this manuscript. A generative AI assistant (Claude, Anthropic) was used to write analysis code, run the experiments, draft and edit the text, and check references. All results were computed by the code provided in the repository, every reference was checked against bibliographic databases, and the author(s) reviewed and take full responsibility for the content.
+
+# Acknowledgments {.unnumbered}
+
+We thank the groups who made the SoyNAM, rice diversity, CIMMYT wheat, maize hybrid and simulated maize datasets publicly available.
+
+# Supplementary Material {.unnumbered}
+
+Supplementary Tables S1–S3, Supplementary Figures S1–S2, the pre-registered research design and the list of deviations are provided as Supplementary Material.
+
+
+# References {.unnumbered}
 
 Angelopoulos, A.N., and Bates, S. (2023). Conformal Prediction: A Gentle Introduction. Foundations and Trends® in Machine Learning 16, 494–591. doi: 10.1561/2200000101
 

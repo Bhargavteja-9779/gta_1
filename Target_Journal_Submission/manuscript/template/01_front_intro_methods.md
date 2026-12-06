@@ -42,11 +42,11 @@ For a candidate with genotype $x$, every method returns an interval $[\ell(x), u
 
 *GBLUP-Gaussian (GAUSS).* Let $K$ be the training relationship matrix, $\delta = \sigma^2_e/\sigma^2_g$ the REML variance ratio, $k_x$ the vector of relationships between $x$ and the training lines and $k_{xx}$ the self-relationship. The PEV of the genetic value of a new candidate (Henderson, 1975) is
 
-$$\mathrm{PEV}(x) = \sigma^2_g\left(k_{xx} - k_x^{\top} P k_x\right),\qquad P = (K+\delta I)^{-1} - \frac{(K+\delta I)^{-1}\mathbf{1}\mathbf{1}^{\top}(K+\delta I)^{-1}}{\mathbf{1}^{\top}(K+\delta I)^{-1}\mathbf{1}}, \tag{1}$$
+$$\mathrm{PEV}(x) = \sigma^2_g(k_{xx} - k_x^{\top} P k_x),\qquad P = (K+\delta I)^{-1} - \frac{(K+\delta I)^{-1}\mathbf{1}\mathbf{1}^{\top}(K+\delta I)^{-1}}{\mathbf{1}^{\top}(K+\delta I)^{-1}\mathbf{1}}, \qquad (1)$$
 
 and the predictive standard deviation of the phenotype is
 
-$$\sigma(x) = \sqrt{\mathrm{PEV}(x) + \sigma^2_e}. \tag{2}$$
+$$\sigma(x) = \sqrt{\mathrm{PEV}(x) + \sigma^2_e}. \qquad (2)$$
 
 GAUSS uses $\hat f(x) \pm z_{1-\alpha/2}\,\sigma(x)$. It applies to GBLUP only.
 
@@ -54,7 +54,7 @@ GAUSS uses $\hat f(x) \pm z_{1-\alpha/2}\,\sigma(x)$. It applies to GBLUP only.
 
 *CV+ (CVplus).* With $K=5$ random folds, let $\hat f_{-k}$ be the predictor fitted without fold $k$ and $R_i = |y_i - \hat f_{-k(i)}(x_i)|$ the out-of-fold residual of training line $i$. The CV+ interval (Barber et al., 2021) is
 
-$$\left[\hat q^{-}_{\alpha}\left\{\hat f_{-k(i)}(x) - R_i\right\},\; \hat q^{+}_{1-\alpha}\left\{\hat f_{-k(i)}(x) + R_i\right\}\right], \tag{3}$$
+$$[\hat q^{-}_{\alpha}\{\hat f_{-k(i)}(x) - R_i\},\; \hat q^{+}_{1-\alpha}\{\hat f_{-k(i)}(x) + R_i\}], \qquad (3)$$
 
 where $\hat q^{+}_{1-\alpha}$ is the $\lceil(1-\alpha)(n+1)\rceil$-th smallest value and $\hat q^{-}_{\alpha}$ the $\lfloor \alpha(n+1)\rfloor$-th smallest value over the $n$ training lines.
 
@@ -70,9 +70,9 @@ RACP modifies CV+ in three ways, each motivated by the structure of genomic sele
 
 *PEV-normalised scores.* Scores are standardised by the GBLUP predictive standard deviation $\sigma_{-k}(x)$ of Equation 2, computed from the relationships between a line and the fold-training set:
 
-$$R_i = \frac{|y_i - \hat f_{-k(i)}(x_i)|}{\sigma_{-k(i)}(x_i)}, \tag{4}$$
+$$R_i = \frac{|y_i - \hat f_{-k(i)}(x_i)|}{\sigma_{-k(i)}(x_i)}, \qquad (4)$$
 
-$$C(x) = \left[\hat q^{-}_{\alpha,w}\left\{\hat f_{-k(i)}(x) - R_i\,\sigma_{-k(i)}(x)\right\},\; \hat q^{+}_{1-\alpha,w}\left\{\hat f_{-k(i)}(x) + R_i\,\sigma_{-k(i)}(x)\right\}\right]. \tag{5}$$
+$$C(x) = [\hat q^{-}_{\alpha,w}\{\hat f_{-k(i)}(x) - R_i\,\sigma_{-k(i)}(x)\},\; \hat q^{+}_{1-\alpha,w}\{\hat f_{-k(i)}(x) + R_i\,\sigma_{-k(i)}(x)\}]. \qquad (5)$$
 
 The normalisation transfers relatedness information from mixed-model theory to any point predictor: intervals widen for candidates distantly related to the training data and narrow for close relatives. $\sigma_{-k}$ is always computed with GBLUP, even when the point predictor is RKHS, LightGBM or an MLP.
 

@@ -2,3 +2,6 @@ SOY yield group {'fdr': {'GROUP': 0.251, 'GROUP_PEV': 0.202, 'RAND': 0.132}, 'po
 SOY yield rand {'fdr': {'GROUP': 0.222, 'GROUP_PEV': 0.229, 'RAND': 0.18}, 'power': {'GROUP': 0.214, 'GROUP_PEV': 0.212, 'RAND': 0.058}}
 SOY height group {'fdr': {'GROUP': 0.217, 'GROUP_PEV': 0.249, 'RAND': 0.194}, 'power': {'GROUP': 0.054, 'GROUP_PEV': 0.055, 'RAND': 0.078}}
 SOY height rand {'fdr': {'GROUP': 0.176, 'GROUP_PEV': 0.188, 'RAND': 0.196}, 'power': {'GROUP': 0.127, 'GROUP_PEV': 0.142, 'RAND': 0.183}}
+SOY R8 group {'fdr': {'GROUP': 0.26, 'GROUP_PEV': 0.305, 'RAND': 0.224}, 'power': {'GROUP': 0.066, 'GROUP_PEV': 0.064, 'RAND': 0.039}}
+SOY R8 rand {'fdr': {'GROUP': 0.195, 'GROUP_PEV': 0.211, 'RAND': 0.197}, 'power': {'GROUP': 0.129, 'GROUP_PEV': 0.14, 'RAND': 0.167}}
+SOY protein group {'fdr': {'GROUP': 0.249, 'GROUP_PEV': 0.22, 'RAND': 0.277}, 'power': {'GROUP': 0.124, 'GROUP_PEV': 0.124, 'RAND': 0.134}}

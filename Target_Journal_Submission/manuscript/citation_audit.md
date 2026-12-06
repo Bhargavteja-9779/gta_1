@@ -1,6 +1,6 @@
 # Citation audit (auto-generated)
 
-Unfilled placeholders: none
+Unfilled placeholders: ['DECISION_PARAGRAPH', 'ROBUSTNESS_PARAGRAPH', 'TIMING_PARAGRAPH']
 
 ## References cited in text
 - angelopoulos2023: 'Angelopoulos and Bates, 2023'

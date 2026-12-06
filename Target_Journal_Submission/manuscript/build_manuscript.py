@@ -99,7 +99,7 @@ def main():
     open(os.path.join(HERE, "citation_audit.md"), "w").write("\n".join(report) + "\n")
     # ---- reference list (alphabetical)
     refs = sorted(used, key=lambda k: (surname(REFS[k]["authors"][0]).lower() if REFS[k].get("authors") else k, str(REFS[k].get("year"))))
-    text += "\n\n# References\n\n" + "\n\n".join(fmt_ref(k, REFS[k]) for k in refs) + "\n"
+    text += "\n\n# References {.unnumbered}\n\n" + "\n\n".join(fmt_ref(k, REFS[k]) for k in refs) + "\n"
     open(os.path.join(HERE, "Final_Manuscript.md"), "w").write(text)
     print("placeholders missing:", missing, "| refs cited:", len(used), "| orphans:", orphan)
 
