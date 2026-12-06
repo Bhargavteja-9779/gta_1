@@ -9607,5 +9607,54 @@
    }
   ]
  },
- "n_configurations": 136
+ "decision": [
+  {
+   "scenario": "group",
+   "method": "GROUP",
+   "fdr": 0.2507706431,
+   "power": 0.1115471435,
+   "n_selected": 29.68,
+   "frac_batches_empty": 0.5
+  },
+  {
+   "scenario": "group",
+   "method": "GROUP_PEV",
+   "fdr": 0.20225935,
+   "power": 0.1119103754,
+   "n_selected": 29.7,
+   "frac_batches_empty": 0.54
+  },
+  {
+   "scenario": "group",
+   "method": "RAND",
+   "fdr": 0.1317805019,
+   "power": 0.0253141403,
+   "n_selected": 5.56,
+   "frac_batches_empty": 0.68
+  }
+ ],
+ "decision_by_dataset": [
+  {
+   "scenario": "group",
+   "dataset": "SOY",
+   "method": "GROUP",
+   "fdr": 0.2507706431,
+   "power": 0.1115471435
+  },
+  {
+   "scenario": "group",
+   "dataset": "SOY",
+   "method": "GROUP_PEV",
+   "fdr": 0.20225935,
+   "power": 0.1119103754
+  },
+  {
+   "scenario": "group",
+   "dataset": "SOY",
+   "method": "RAND",
+   "fdr": 0.1317805019,
+   "power": 0.0253141403
+  }
+ ],
+ "n_configurations": 137
 }

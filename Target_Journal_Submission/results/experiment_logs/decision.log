@@ -1,1 +1,4 @@
 SOY yield group {'fdr': {'GROUP': 0.251, 'GROUP_PEV': 0.202, 'RAND': 0.132}, 'power': {'GROUP': 0.112, 'GROUP_PEV': 0.112, 'RAND': 0.025}}
+SOY yield rand {'fdr': {'GROUP': 0.222, 'GROUP_PEV': 0.229, 'RAND': 0.18}, 'power': {'GROUP': 0.214, 'GROUP_PEV': 0.212, 'RAND': 0.058}}
+SOY height group {'fdr': {'GROUP': 0.217, 'GROUP_PEV': 0.249, 'RAND': 0.194}, 'power': {'GROUP': 0.054, 'GROUP_PEV': 0.055, 'RAND': 0.078}}
+SOY height rand {'fdr': {'GROUP': 0.176, 'GROUP_PEV': 0.188, 'RAND': 0.196}, 'power': {'GROUP': 0.127, 'GROUP_PEV': 0.142, 'RAND': 0.183}}

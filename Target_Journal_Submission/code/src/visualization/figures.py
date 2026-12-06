@@ -77,11 +77,14 @@ def fig_relatedness_shift():
 
 
 # ---------------------------------------------------------------- Figure 3: coverage by scenario
+SHORT = {"GAUSS": "GBLUP-G", "SCP": "SCP", "CVplus": "CV+", "CQR": "CQR", "LWCP": "LWCP", "RACP": "RACP"}
+
+
 def fig_coverage_main(d):
     sub = d[(d.tag == "") & d.dataset.isin(MAIN_DS) & (d.alpha == 0.1) & d.method.isin(BASE)]
     fig, axs = plt.subplots(2, 5, figsize=(180 * MM, 88 * MM), sharey="row")
     for j, ds in enumerate(MAIN_DS):
-        for i, (sc, ttl) in enumerate((("rand", "random CV (exchangeable)"), ("group", "new groups (shift)"))):
+        for i, (sc, ttl) in enumerate((("rand", "random CV"), ("group", "new groups"))):
             ax = axs[i, j]; s = sub[(sub.dataset == ds) & (sub.scenario == sc)]
             ax.axhspan(0.88, 0.92, color="#f2f2f2", lw=0); ax.axhline(0.9, color="#191919", lw=0.6, ls="--")
             for k, m in enumerate(BASE):
@@ -91,13 +94,13 @@ def fig_coverage_main(d):
                 x = k + np.random.default_rng(k).uniform(-0.18, 0.18, len(v))
                 ax.scatter(x, v, s=9, color=COL[m], marker=MARK[m], alpha=0.55, lw=0)
                 ax.plot([k - 0.3, k + 0.3], [np.median(v)] * 2, color=COL[m], lw=1.6)
-            ax.set_xticks(range(len(BASE))); ax.set_xticklabels([LABEL[m].replace(" (proposed)", "").replace(" (random folds)", "") for m in BASE], rotation=60, ha="right")
+            ax.set_xticks(range(len(BASE))); ax.set_xticklabels([SHORT.get(m, m) for m in BASE], rotation=45, ha="right")
             if i == 0:
                 ax.set_title(DSL[ds]); ax.set_xticklabels([])
             if j == 0:
-                ax.set_ylabel(f"coverage, {ttl}")
+                ax.set_ylabel(f"{ttl}\nempirical coverage")
             ax.grid(axis="y")
-    fig.text(0.5, -0.02, "Each point = one trait × point predictor (mean of repeats); bar = median; dashed = nominal 0.90; band = ±0.02.", ha="center", fontsize=6, color="#666666")
+    fig.align_ylabels(axs[:, 0])
     save(fig, "Figure3_coverage_by_scenario")
 
 
